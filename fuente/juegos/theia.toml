@@ -17,11 +17,12 @@ derechos = "© MissingSeven y los autores de sus recursos"
 archivo = "THEIA-castellano-v1.0.zip"
 etiqueta = "theia-v1.0"
 
-# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
-  "Año 2310. El mundo de Ariathale vive del Atlas, un mineral que le da energía, pero se ha abusado tanto de él que empieza a agotarse. Para conservar lo que queda, los gobernantes han prohibido la tecnología que lo usa.",
-  "Seth, antiguo guardia del Imperio de Levizoa, huye de sus propios compañeros: creen que tiene algo que ver con la solución a la crisis.",
-  "Es un juego de rol japonés de corte clásico, con combates por turnos, armas que se fabrican y mejoran, misiones secundarias y minijuegos. Tiene 19 personajes jugables y cinco finales, y dura unas 40 horas.",
+  "Año 2310. El mundo de Ariathale se ha levantado gracias al Atlas, un mineral cristalino capaz de alimentar casi cualquier cosa. Durante mucho tiempo pareció inagotable y se usó sin medida. Ahora queda muy poco, y el planeta entero ha entrado en crisis.",
+  "Los gobernantes de todos los Estados se reunieron en Halderos, la Ciudad-Torre, la más rica e importante de Ariathale, para decidir qué hacer. El acuerdo fue drástico: prohibir la tecnología Atlas hasta encontrar otra fuente de energía que la sustituya.",
+  "Mientras el mundo aprende a vivir sin ella, un joven huye de sus antiguos compañeros. Es Seth, que fue guardia del Imperio de Levizoa y lo dejó todo atrás. Lo persiguen por orden de Lord Meister, vasallo del emperador, convencido de que Seth tiene relación con la posible solución a la Crisis.",
+  "Seth no piensa volver. Pero en su huida se le irá uniendo gente, cada cual con sus motivos para acompañarlo, y pronto tendrá que preguntarse qué quieren de él y cuánto tiempo más puede seguir corriendo.",
 ]
 
 traducido = [

@@ -15,11 +15,12 @@ derechos = "© Sui Ishida / BROCCOLI"
 archivo = "jackjeanne-es-parche-2026-12-28.zip"
 etiqueta = "jack-jeanne-2026-12-28"
 
-# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
-  "Kisa Tachibana está a punto de renunciar a su sueño de actuar cuando le ofrecen una plaza en la prestigiosa Escuela de Teatro Univeil. Hay un problema: es una escuela solo para chicos, y nadie puede descubrir que ella no lo es.",
-  "En Univeil, los alumnos interpretan todos los papeles: los masculinos se llaman Jack y los femeninos, Jeanne. Tienes un curso para hacerte un sitio en el escenario.",
-  "Entre función y función eliges qué clases entrenar y con quién pasar el tiempo libre. Las canciones y los bailes de cada obra se juegan como partidas de ritmo. Los personajes son de Sui Ishida, autor de Tokyo Ghoul.",
+  "A Kisa Tachibana siempre le ha gustado el teatro, pero está a punto de renunciar a su sueño de actuar. Entonces recibe una oferta inesperada: una plaza en la Escuela de Teatro Univeil, la más prestigiosa, de donde salen las grandes estrellas.",
+  "Hay un problema. Univeil es una escuela solo para chicos, en la que los alumnos interpretan todos los papeles: los Jack hacen los masculinos y las Jeanne, los femeninos. Kisa podrá estudiar allí con dos condiciones: que nadie descubra que es una chica y que, a final de curso, consiga un papel protagonista en la función más importante del año.",
+  "Así entra en Quartz, una de las cuatro clases de la escuela. Cada una tiene su propia manera de entender el teatro, y todas compiten entre sí, función tras función, por ser la mejor.",
+  "Kisa tendrá que abrirse paso entre compañeros con mucho talento, que también cargan con sus ambiciones, sus dudas y sus secretos. Un curso entero para ensayar, cantar, bailar y subir al escenario, interpretando a hombres y a mujeres delante del público y un papel aún más difícil cuando baja el telón.",
 ]
 
 traducido = [

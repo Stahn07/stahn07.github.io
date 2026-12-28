@@ -15,11 +15,13 @@ derechos = "© AQUAPLUS / Leaf"
 archivo = "WA2-castellano-v1.0.zip"
 etiqueta = "white-album-2-v1.0"
 
-# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
-  "Finales de otoño, último curso de instituto. Falta poco para el festival y el Club de Música Ligera se ha quedado casi sin miembros. Un estudiante que ensaya con la guitarra se empeña en reunir un grupo a tiempo para tocar.",
-  "A partir de ahí es un drama romántico para adultos, largo y con mucho peso de la música y del invierno. Se lee casi todo el tiempo y tus decisiones llevan a finales distintos.",
-  "No hace falta haber jugado al primer White Album: la historia y los protagonistas son otros. Special Contents reúne historias y extras añadidos; déjalo para cuando termines el juego.",
+  "Finales de otoño, último curso de instituto. Haruki Kitahara, un alumno responsable y con fama de sermoneador, ha aprendido a tocar la guitarra para llevarse al menos un buen recuerdo de esos años: subir al escenario del festival con el Club de Música Ligera.",
+  "A un mes de la actuación, el grupo se deshace entre peleas. Se quedan sin batería, sin bajo, sin teclado y sin cantante. Solo resisten dos guitarras, y una de ellas es la suya, que todavía está aprendiendo.",
+  "Una tarde, casi dándolo todo por perdido, Haruki ensaya solo en la sala de música mientras se pone el sol. Desde el aula de al lado, un piano empieza a acompañarlo. Y desde la azotea, una voz clara se suma a los dos. Durante unos minutos, tres personas comparten la misma canción sin verse las caras.",
+  "Haruki se empeña en averiguar quiénes son y en convencerlos de subir con él al escenario. Así empieza un otoño de ensayos a contrarreloj en el que todos lo dan todo y se vuelven inseparables. Y en el que alguien se enamora, quizá demasiado tarde y de quien no debía.",
+  "Después llega el invierno, y la nieve lo cubre todo.",
 ]
 
 traducido = [
@@ -43,6 +45,7 @@ probado = [
 ]
 sin_probar = ["El instalador en un Windows real."]
 avisos = [
+  "No hace falta haber jugado al primer White Album. Special Contents reúne historias y extras: déjalo para cuando termines el juego.",
   "Las partidas guardadas siguen valiendo.",
   "Si el instalador dice que un archivo no es el del parche inglés v2.1.0, reinstala ese parche y repite.",
 ]

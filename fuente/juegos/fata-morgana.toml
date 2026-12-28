@@ -17,11 +17,12 @@ derechos = "© NOVECT / MangaGamer"
 archivo = "FataMorgana-RemaidOfDreams-ES.zip"
 etiqueta = "fata-morgana-2026-12-28"
 
-# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
-  "Despiertas en una mansión en ruinas, sin memoria y sin saber siquiera si sigues con vida. Una mujer de ojos de jade te recibe como señor de la casa y se presenta como tu Sirvienta.",
-  "Con ella recorres la mansión. Cada puerta lleva a otra época y a la tragedia de quienes vivieron allí. Quizá en alguna encuentres un rastro de quién eres.",
-  "Es una novela visual de misterio gótico: se lee como un libro ilustrado, con música y alguna decisión. Remaid of Dreams reúne también A Requiem for Innocence y otras historias; empieza por el juego principal.",
+  "Despiertas en una mansión vieja y en ruinas. No recuerdas quién eres ni cómo has llegado, y ni siquiera tienes la certeza de seguir con vida. Ante ti hay una mujer de ojos de jade que asegura que tú eres el señor de la casa y ella, tu Sirvienta.",
+  "Como no recuerdas nada, se ofrece a ayudarte. Por los pasillos vacíos de la mansión hay puertas, y cada una da a otra época de la misma casa. Detrás de ellas aguardan las personas que la habitaron y las desgracias que cayeron sobre ellas. Puede que entre todas encuentres algún rastro de ti.",
+  "Tras la primera, en 1603, florecen las rosas en el jardín donde juegan dos hermanos inseparables. Tras la segunda, un siglo después, la casa está abandonada y en ella se esconde una bestia que dice querer vivir en paz. Tras la tercera, en plena época del ferrocarril, vive un hombre de negocios entregado a su ambición, y con él, su esposa.",
+  "La Sirvienta te lleva de la mano de una historia a otra, y tú solo puedes mirar. Pero ¿qué tienen que ver contigo esas personas? ¿Y quién es la mujer que te las enseña?",
 ]
 
 traducido = [
@@ -51,6 +52,7 @@ probado = [
 ]
 sin_probar = ["Los instaladores para Windows, en un Windows real."]
 avisos = [
+  "Remaid of Dreams reúne también A Requiem for Innocence y otras historias. Empieza por el juego principal.",
   "Si actualizas Remaid of Dreams o compruebas sus archivos con su instalador, hay que volver a aplicar el parche.",
   "En Android, alguna línea puede cortarse a mitad de palabra antes de una letra con tilde. Es un fallo del mod que el parche solo corrige en PC.",
 ]
