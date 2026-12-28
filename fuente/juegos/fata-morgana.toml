@@ -9,6 +9,8 @@ lineas = 42373
 color = "#8e1431"
 # Imagen oficial en img/juegos/fata-morgana.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 100%"
+# Lo mismo para el artwork de la ficha, img/arte/fata-morgana.webp.
+encuadre_ficha = "100% 40%"
 derechos = "© NOVECT / MangaGamer"
 archivo = "FataMorgana-RemaidOfDreams-ES.zip"
 etiqueta = "fata-morgana-2026-12-28"

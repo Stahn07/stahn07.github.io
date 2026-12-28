@@ -44,8 +44,14 @@ for j in juegos:
     j |= huellas[j["archivo"]]
     oficial = RAIZ / "img" / "juegos" / f"{j['id']}.webp"
     j["img"] = f"img/juegos/{j['id']}.webp" if oficial.exists() else f"img/portadas/{j['id']}.svg"
+    arte = f"img/arte/{j['id']}.webp"
+    j["arte"] = arte if (RAIZ / arte).exists() else j["img"]
     j["mb"] = f"{round(j['bytes'] / 1e6)} MB"
 f_huellas.write_text(json.dumps(huellas, indent=1) + "\n")
+
+def v(ruta):
+    """Ruta con una marca del contenido, para que el navegador no use una copia vieja."""
+    return f"{ruta}?v={hashlib.sha256((RAIZ / ruta).read_bytes()).hexdigest()[:8]}"
 
 def pagina(titulo, desc, cuerpo, base="", ruta="", imagen="portada.jpg", estilo=""):
     og = f'<meta property="og:url" content="{WEB}/{ruta}"><link rel="canonical" href="{WEB}/{ruta}"><meta property="og:image" content="{WEB}/img/{imagen}"><meta name="twitter:card" content="summary_large_image">' if WEB else ""
@@ -60,7 +66,7 @@ def pagina(titulo, desc, cuerpo, base="", ruta="", imagen="portada.jpg", estilo=
 <meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}">{og}
 <link rel="icon" href="{base}img/icono.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{base}letras/letras.css">
-<link rel="stylesheet" href="{base}estilo.css">
+<link rel="stylesheet" href="{base}{v("estilo.css")}">
 </head>
 <body{f' style="{estilo}"' if estilo else ""}>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -86,10 +92,10 @@ def boton(j):
 
 # --- Portada ---------------------------------------------------------------------
 carteles = "".join(f"""<a class="cartel" href="juegos/{j['id']}.html" style="--c:{j['color']}">
-<img src="{j['img']}" alt="" style="object-position:{j['encuadre']}">
+<img src="{v(j['img'])}" alt="" style="object-position:{j['encuadre']}">
 <span class="cartel-txt"><b>{esc(j['titulo'])}</b><span>{esc(' · '.join(j['plataformas']))}</span><span class="cartel-estado">{esc(j['corto'])}</span></span></a>""" for j in juegos)
-novedades = sorted(((v, j) for j in juegos for v in j["versiones"]), key=lambda x: x[0]["fecha"], reverse=True)[:6]
-novedades = "".join(f"""<li><a href="juegos/{j['id']}.html"><img src="{j['img']}" alt="" width="72" height="72" loading="lazy"><span><b>{esc(j['titulo'])}</b><span>{rico(v['cambios'])}</span></span><span class="cuando">{nombre_version(v['version']) + ' · ' if '/' not in v['version'] else ''}{fecha(v['fecha'])}</span></a></li>""" for v, j in novedades)
+novedades = sorted(((x, j) for j in juegos for x in j["versiones"]), key=lambda n: n[0]["fecha"], reverse=True)[:6]
+novedades = "".join(f"""<li><a href="juegos/{j['id']}.html"><img src="{v(j['img'])}" alt="" width="72" height="72" loading="lazy"><span><b>{esc(j['titulo'])}</b><span>{rico(x['cambios'])}</span></span><span class="cuando">{nombre_version(x['version']) + ' · ' if '/' not in x['version'] else ''}{fecha(x['fecha'])}</span></a></li>""" for x, j in novedades)
 donde = "".join(f"""<li><a href="juegos/{j['id']}.html#instalar"><b>{esc(j['titulo'])}</b><span>{esc(', '.join(i['donde'] for i in j['instalar']))}</span></a></li>""" for j in juegos)
 preguntas = "".join(f"<details><summary>{esc(q['p'])}</summary><p>{rico(q['r'])}</p></details>" for q in sitio["preguntas"])
 total = sum(j["lineas"] for j in juegos) // 1000 * 1000
@@ -114,14 +120,14 @@ for j in juegos:
     c = RAIZ / "img" / "capturas" / j["id"]
     fotos = sorted(p for p in c.glob("*") if p.suffix.lower() in (".webp", ".png", ".jpg", ".jpeg", ".avif")) if c.is_dir() else []
     capturas = f'<section class="banda"><h2>Capturas</h2><div class="capturas">' + "".join(f'<a href="../img/capturas/{j["id"]}/{esc(p.name)}"><img src="../img/capturas/{j["id"]}/{esc(p.name)}" alt="{esc(j["titulo"])} en castellano, captura {n}" loading="lazy"></a>' for n, p in enumerate(fotos, 1)) + "</div></section>" if fotos else ""
-    v = j["versiones"][0]
-    datos = [("Plataforma", ", ".join(j["plataformas"])), ("Versión", v["version"]), ("Líneas traducidas", miles(j["lineas"])), ("Género", j["genero"]), ("Estudio", j["estudio"])]
+    actual = j["versiones"][0]
+    datos = [("Plataforma", ", ".join(j["plataformas"])), ("Versión", actual["version"]), ("Líneas traducidas", miles(j["lineas"])), ("Género", j["genero"]), ("Estudio", j["estudio"])]
     instalar = "".join(f"<div><h3>{esc(i['donde'])}</h3><ol class='pasos'>" + "".join(f"<li>{rico(p)}</li>" for p in i["pasos"]) + "</ol></div>" for i in j["instalar"])
     pend = f'<div><h2>Qué no está en castellano</h2>{lista(j["pendiente"], "no")}</div>' if j["pendiente"] else ""
     avisos = f"<h3>Ten en cuenta</h3>{lista(j['avisos'])}" if j["avisos"] else ""
     creditos = f"<h2>Créditos</h2><p>{rico(j['creditos'])}</p>" if j.get("creditos") else ""
     versiones = "".join(f"<li><b>{nombre_version(x['version'])}</b><span>{fecha(x['fecha']) + '. ' if '/' not in x['version'] else ''}{rico(x['cambios'])}</span></li>" for x in j["versiones"])
-    cuerpo = f"""<section class="ficha-cab"><div class="caratula"><img src="../{j['img']}" alt="Carátula de {esc(j['titulo'])}"></div>
+    cuerpo = f"""<section class="ficha-cab"><img src="../{v(j['arte'])}" alt="Ilustración oficial de {esc(j['titulo'])}" style="object-position:{j['encuadre_ficha']}">
 <div class="ficha-txt"><h1>{esc(j['titulo'])}</h1>{f"<p class='sub'>{esc(j['subtitulo'])}</p>" if j['subtitulo'] else ""}<p>{esc(j['resumen'])}</p>
 <p class="acciones">{boton(j)}<a class="boton claro" href="#instalar">Cómo se instala</a></p><p class="nota">El parche no incluye el juego.</p></div></section>
 <dl class="datos banda">{"".join(f"<div><dt>{a}</dt><dd>{esc(b)}</dd></div>" for a, b in datos)}</dl>

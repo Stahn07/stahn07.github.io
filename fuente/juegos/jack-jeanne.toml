@@ -9,6 +9,8 @@ lineas = 84288
 color = "#8f1f5c"
 # Imagen oficial en img/juegos/jack-jeanne.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 50%"
+# Lo mismo para el artwork de la ficha, img/arte/jack-jeanne.webp.
+encuadre_ficha = "18% 25%"
 derechos = "© Sui Ishida / BROCCOLI"
 archivo = "jackjeanne-es-parche-2026-12-28.zip"
 etiqueta = "jack-jeanne-2026-12-28"
