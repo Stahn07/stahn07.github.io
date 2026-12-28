@@ -14,5 +14,9 @@
  "THEIA-castellano-v1.0.zip": {
   "bytes": 6430641,
   "sha256": "9f689664c6761b999797f85073b4a6bac8f0d706984eb17e243474dfeec1e94c"
+ },
+ "THEIA-castellano-v1.1.zip": {
+  "bytes": 6583913,
+  "sha256": "2ab7b784edd19db8d5c41b69ba3bc7a68bfe7b071b8d9f620c992367e8fe40c7"
  }
 }

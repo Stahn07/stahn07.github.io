@@ -14,8 +14,8 @@ encuadre = "50% 100%"
 # Lo mismo para la ilustración de la ficha, img/arte/theia.webp.
 encuadre_ficha = "50% 0%"
 derechos = "© MissingSeven y los autores de sus recursos"
-archivo = "THEIA-castellano-v1.0.zip"
-etiqueta = "theia-v1.0"
+archivo = "THEIA-castellano-v1.1.zip"
+etiqueta = "theia-v1.1"
 
 # La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
@@ -28,11 +28,10 @@ descripcion = [
 traducido = [
   "Todos los diálogos, tutoriales y libros del juego.",
   "Menús, habilidades, objetos, equipo y enemigos.",
-  "377 imágenes con texto: menús, rótulos y carteles.",
+  "390 imágenes con texto: menús, rótulos y carteles.",
 ]
 pendiente = [
-  "Los nombres propios de varias armas, como Gaia Claw o Holy Heart, que se quedan como en el original.",
-  "El rótulo «Sketch» de unos bocetos.",
+  "Los nombres propios de varias armas, como Gaia Claw o Holy Heart, que el autor ya puso en inglés en el original italiano.",
 ]
 necesitas = [
   "El juego en su versión oficial en español, «Theia ESP Orihalcon V2-08». Es gratuito y se descarga en [la página oficial](https://missingseven.itch.io/theia#download).",
@@ -69,6 +68,11 @@ pasos = [
   "Cierra el juego y extrae el .zip entero.",
   "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Theia ESP Orihalcon V2-08\"`.",
 ]
+
+[[versiones]]
+version = "1.1"
+fecha = "2026-12-29"
+cambios = "Traducidos los nombres de tres armas (Hacha Marut, Brazalete Atlas y Flamberga) y los rótulos de unos bocetos. Se instala encima de la 1.0."
 
 [[versiones]]
 version = "1.0"
