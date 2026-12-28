@@ -7,6 +7,9 @@ genero = "Novela visual con ritmo y gestión"
 estudio = "Broccoli"
 lineas = 84288
 color = "#8f1f5c"
+# Imagen oficial en img/juegos/jack-jeanne.webp. «encuadre» es la parte que se ve en la portada.
+encuadre = "50% 50%"
+derechos = "© Sui Ishida / BROCCOLI"
 archivo = "jackjeanne-es-parche-2026-12-28.zip"
 etiqueta = "jack-jeanne-2026-12-28"
 
