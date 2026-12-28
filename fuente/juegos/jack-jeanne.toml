@@ -1,0 +1,63 @@
+titulo = "Jack Jeanne"
+subtitulo = ""
+resumen = "La historia completa, la interfaz, la ayuda y 81 imágenes con texto, en castellano. Se instala como mod."
+corto = "Historia e interfaz completas"
+plataformas = ["Nintendo Switch"]
+genero = "Novela visual con ritmo y gestión"
+estudio = "Broccoli"
+lineas = 84288
+color = "#8f1f5c"
+archivo = "jackjeanne-es-parche-2026-12-28.zip"
+etiqueta = "jack-jeanne-2026-12-28"
+
+traducido = [
+  "La historia completa: todas las rutas, escenas sueltas y finales.",
+  "Menús, opciones, guardado, calendario, mapa, avisos y controles.",
+  "La ayuda y el glosario, con sus imágenes.",
+  "Fichas de personajes, trofeos, títulos de escenas y galería.",
+  "81 imágenes con texto: 42 carteles y 39 capturas de la ayuda.",
+]
+pendiente = [
+  "Las voces siguen en japonés.",
+  "Los vídeos y la letra de las canciones, que va dentro de la imagen.",
+  "El texto japonés que forma parte de los dibujos, igual que en la versión inglesa.",
+  "Casi todos los títulos de la banda sonora.",
+]
+necesitas = [
+  "Tu copia del juego en inglés, con la actualización v131072.",
+  "El RomFS del juego ya actualizado, extraído de tu copia.",
+  "`xdelta3`.",
+]
+
+quitar = "Borra la carpeta `jackjeanne-es` de la carpeta de mods. Los archivos del juego no se tocan."
+probado = [
+  "`aplicar.sh` en Linux: el resultado es idéntico al esperado.",
+  "Una versión de prueba del mod, en un emulador para Android.",
+]
+sin_probar = [
+  "`aplicar.bat`, en Windows.",
+  "Una consola con Atmosphère.",
+  "Una partida completa de principio a fin: puede haber erratas o algún texto que no quepa.",
+]
+avisos = []
+
+[[instalar]]
+donde = "Linux y Mac"
+pasos = [
+  "Extrae el .zip, abre una terminal en la carpeta y ejecuta `./aplicar.sh /ruta/al/romfs`.",
+  "Se crea la carpeta `jackjeanne-es`. Cópiala en la carpeta de mods del juego.",
+  "Deja el juego en inglés: la traducción sustituye a ese idioma.",
+]
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Extrae el .zip y pon `xdelta3.exe` en la misma carpeta.",
+  "Arrastra la carpeta del RomFS encima de `aplicar.bat`.",
+  "Copia la carpeta `jackjeanne-es` que se crea en la carpeta de mods del juego.",
+  "Deja el juego en inglés: la traducción sustituye a ese idioma.",
+]
+
+[[versiones]]
+version = "28/12/2026"
+fecha = "2026-12-28"
+cambios = "Primera versión pública."

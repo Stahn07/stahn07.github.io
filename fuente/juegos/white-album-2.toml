@@ -1,0 +1,57 @@
+titulo = "White Album 2"
+subtitulo = "Extended Edition y Special Contents"
+resumen = "Guion completo, menús, imágenes, voces de fondo y vídeos en castellano, con instalador para Windows y Linux."
+corto = "Traducción completa"
+plataformas = ["PC"]
+genero = "Novela visual para mayores de 18 años"
+estudio = "Leaf / AQUAPLUS"
+lineas = 71196
+color = "#1f4487"
+archivo = "WA2-castellano-v1.0.zip"
+etiqueta = "white-album-2-v1.0"
+
+traducido = [
+  "El guion completo del juego y de Special Contents.",
+  "Menús, mensajes del programa, letreros e imágenes con texto.",
+  "Las voces de fondo y los vídeos, con subtítulos.",
+  "Subtítulos para las once grabaciones de audio que incluye el parche inglés.",
+]
+pendiente = ["Las dos novelas digitales que acompañan al parche inglés: no van en este parche."]
+necesitas = [
+  "El juego original japonés, instalado.",
+  "El [parche inglés de MAO v2.1.0](https://mao-tls.github.io/white-album-2/), ya instalado. Este parche se aplica encima.",
+  "Unos 700 MB libres, y 1,3 GB más si quieres los vídeos.",
+  "Para los vídeos, `ffmpeg`. En Windows sirve el que descarga el «Movie Patcher» del parche inglés.",
+]
+
+quitar = "Ejecuta `Instalar.exe --restaurar` o `./instalar-linux --restaurar` desde una terminal. Vuelve al parche inglés."
+probado = [
+  "El instalador de Linux, sobre los archivos del parche inglés v2.1.0: instala los textos de los dos programas y también vuelve al inglés.",
+  "El instalador de Windows, con Wine.",
+]
+sin_probar = ["El instalador en un Windows real."]
+avisos = [
+  "Las partidas guardadas siguen valiendo.",
+  "Si el instalador dice que un archivo no es el del parche inglés v2.1.0, reinstala ese parche y repite.",
+]
+creditos = "Parche inglés: MAO (dirección), GPT-6 Astra (traducción) y gambs. Base técnica: Todokanai Translation. Subtítulos de las voces de fondo: Ben (Avuxo) y Todokanai Translation."
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Copia la carpeta extraída dentro de la carpeta del juego y abre `Instalar.exe`.",
+  "Comprueba que en la lista salgan el juego y Special Contents, y responde a las preguntas.",
+]
+[[instalar]]
+donde = "Linux"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/WHITE ALBUM2\"`.",
+  "Comprueba que en la lista salgan el juego y Special Contents. Lo encuentra solo si está en la carpeta de al lado.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2026-12-28"
+cambios = "Primera versión pública."

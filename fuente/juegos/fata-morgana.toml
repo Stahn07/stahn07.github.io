@@ -1,0 +1,67 @@
+titulo = "The House in Fata Morgana"
+subtitulo = "Remaid of Dreams"
+resumen = "El juego principal completo en castellano, con sus imágenes y el vídeo de introducción. Para Steam y Android."
+corto = "Juego principal completo"
+plataformas = ["PC (Steam)", "Android"]
+genero = "Novela visual"
+estudio = "Novectacle"
+lineas = 42373
+color = "#8e1431"
+archivo = "FataMorgana-RemaidOfDreams-ES.zip"
+etiqueta = "fata-morgana-2026-12-28"
+
+traducido = [
+  "El juego principal: prólogo, Puertas 1 a 9, epílogo, finales malos y recuerdos.",
+  "«Entre bastidores», el extra del juego principal.",
+  "La historia principal de A Requiem for Innocence, salvo unas 280 líneas que se han dejado en inglés a propósito.",
+  "Las imágenes con texto del juego principal y los subtítulos del vídeo de introducción.",
+  "Algunas historias cortas. Reincarnation y las historias cortas 4 a 18 ya venían en español y no se han tocado.",
+]
+pendiente = [
+  "Los finales y extras de A Requiem for Innocence, y sus imágenes con texto.",
+  "The Seventh Lair y Erasmus.",
+]
+necesitas = [
+  "El juego en Steam (Windows o Linux) o la app de Google Play.",
+  "En Linux, `xdelta3`. En Windows ya va incluido.",
+  "Para Android, un PC con ADB: el parche se instala desde el ordenador.",
+]
+
+quitar = "En Steam: clic derecho en el juego, Propiedades, Archivos instalados, Verificar integridad. Para Android, los pasos están en el `LEEME.txt`."
+probado = [
+  "El instalador de Linux, sobre los archivos originales de Steam: el resultado es idéntico al esperado.",
+  "La traducción, instalada en un dispositivo Android.",
+]
+sin_probar = ["Los instaladores para Windows, en un Windows real."]
+avisos = [
+  "Si Steam actualiza el juego o verifica sus archivos, hay que volver a aplicar el parche.",
+  "En Android, alguna línea puede cortarse a mitad de palabra antes de una letra con tilde. Es un fallo del juego que el parche solo corrige en PC.",
+]
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Haz doble clic en `aplicar-pc-windows.bat`. Si no encuentra el juego, arrastra la carpeta «Remaid of Dreams» encima del archivo.",
+  "En la configuración del juego, elige «Español».",
+]
+[[instalar]]
+donde = "Linux y Steam Deck"
+pasos = [
+  "Instala `xdelta3` y cierra el juego.",
+  "Abre una terminal en la carpeta del parche y ejecuta `./aplicar-pc-linux.sh`.",
+  "En la configuración del juego, elige «Español».",
+]
+[[instalar]]
+donde = "Android"
+pasos = [
+  "Abre el juego una vez para que prepare sus datos y ciérralo del todo.",
+  "Activa la depuración USB en el móvil y conéctalo al PC.",
+  "Ejecuta `aplicar-android-windows.bat` o `./aplicar-android-linux.sh`. El `LEEME.txt` explica cómo preparar ADB.",
+  "En la configuración del juego, elige «Español».",
+]
+
+[[versiones]]
+version = "28/12/2026"
+fecha = "2026-12-28"
+cambios = "Primera versión pública."
