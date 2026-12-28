@@ -1,7 +1,9 @@
 titulo = "THEIA – The Crimson Eclipse"
 subtitulo = "Orihalcon Edition"
-resumen = "El juego completo en español de España: diálogos, menús, tutoriales e imágenes, con instalador para Windows y Linux. El juego es gratuito."
-corto = "Traducción completa"
+resumen = "Retraducción completa: el juego ya estaba en español y esta es una traducción nueva al español de España, hecha a partir del texto en inglés."
+# Línea bajo los botones (admite enlaces). Sin ella sale «El parche no incluye el juego.»
+nota = "El parche no incluye el juego, que es gratuito: [página oficial de THEIA](https://missingseven.itch.io/theia). Se instala sobre su [traducción al español, de Pizus](https://missingseven.itch.io/theia#download), que se descarga allí mismo."
+corto = "Retraducción completa"
 plataformas = ["PC"]
 genero = "Rol japonés"
 estudio = "MissingSeven"
@@ -22,7 +24,7 @@ traducido = [
 ]
 pendiente = []
 necesitas = [
-  "El juego en su versión oficial en español, «Theia ESP Orihalcon V2-08». Es gratuito y se descarga en [la página de MissingSeven](https://missingseven.itch.io/theia).",
+  "El juego en su versión oficial en español, «Theia ESP Orihalcon V2-08». Es gratuito y se descarga en [la página oficial](https://missingseven.itch.io/theia#download).",
   "Tenerlo extraído del .rar. El parche solo funciona sobre esa versión.",
 ]
 
@@ -41,7 +43,7 @@ avisos = [
   "Si las letras se ven borrosas o raras, a tu sistema le falta la fuente MS Gothic. Instala las «Game Fonts» de la página del juego.",
   "Si el instalador dice que un archivo no es el de la versión V2-08, descarga el juego otra vez y repite.",
 ]
-creditos = "Juego: MissingSeven. Traducción al inglés: CrawlingChaox, Reem, Why Bother, SognatoreRadicale y MissingSeven. Traducción oficial al español: Pizus; este parche se instala sobre ella."
+creditos = "Juego: MissingSeven. Traducción al inglés: CrawlingChaox, Reem, Why Bother, SognatoreRadicale y MissingSeven. Traducción al español incluida en la página oficial: [Pizus](https://missingseven.itch.io/theia#download); este parche se instala sobre ella."
 
 [[instalar]]
 donde = "Windows"
