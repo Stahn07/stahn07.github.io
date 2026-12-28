@@ -43,6 +43,7 @@ code{background:var(--cod);color:var(--ink);padding:.08em .36em;border-radius:5p
 .ficha-cab :focus-visible{outline-color:#fff}
 .datos{display:flex;flex-wrap:wrap;gap:16px 48px;margin:0;padding-block:24px;border-bottom:1px solid var(--ray)}.datos dt{color:var(--sua);font-size:16px}.datos dd{margin:0;font-weight:700;font-size:20px;line-height:1.25}
 .pareja{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px}.pareja+.pareja{padding-top:0}
+.sinopsis{padding-bottom:0}.sinopsis p{font-size:20px}
 .banda li,.franja li{overflow-wrap:break-word}.pareja ul:not(.versiones) li{position:relative;padding:0 0 10px 26px;max-width:62ch}
 .pareja ul:not(.versiones) li::before{content:"";position:absolute;left:3px;top:.55em;width:8px;height:8px;border-radius:50%;background:currentColor}
 .pareja ul.si li::before{width:14px;height:7px;left:0;top:.42em;border-radius:0;background:none;border:solid var(--ac);border-width:0 0 3px 3px;transform:rotate(-45deg)}

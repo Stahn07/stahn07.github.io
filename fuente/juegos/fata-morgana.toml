@@ -15,6 +15,13 @@ derechos = "© NOVECT / MangaGamer"
 archivo = "FataMorgana-RemaidOfDreams-ES.zip"
 etiqueta = "fata-morgana-2026-12-28"
 
+# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+descripcion = [
+  "Despiertas en una mansión en ruinas, sin memoria y sin saber siquiera si sigues con vida. Una mujer de ojos de jade te recibe como señor de la casa y se presenta como tu Sirvienta.",
+  "Con ella recorres la mansión. Cada puerta lleva a otra época y a la tragedia de quienes vivieron allí. Quizá en alguna encuentres un rastro de quién eres.",
+  "Es una novela visual de misterio gótico: se lee como un libro ilustrado, con música y alguna decisión. Esta edición incluye también A Requiem for Innocence y otras historias; empieza por el juego principal.",
+]
+
 traducido = [
   "El juego principal: prólogo, Puertas 1 a 9, epílogo, finales malos y recuerdos.",
   "«Entre bastidores», el extra del juego principal.",

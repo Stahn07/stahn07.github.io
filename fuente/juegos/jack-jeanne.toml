@@ -15,6 +15,13 @@ derechos = "© Sui Ishida / BROCCOLI"
 archivo = "jackjeanne-es-parche-2026-12-28.zip"
 etiqueta = "jack-jeanne-2026-12-28"
 
+# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+descripcion = [
+  "Kisa Tachibana está a punto de renunciar a su sueño de actuar cuando le ofrecen una plaza en la prestigiosa Escuela de Teatro Univeil. Hay un problema: es una escuela solo para chicos, y nadie puede descubrir que ella no lo es.",
+  "En Univeil, los alumnos interpretan todos los papeles: los masculinos se llaman Jack y los femeninos, Jeanne. Tienes un curso para hacerte un sitio en el escenario.",
+  "Entre función y función eliges qué clases entrenar y con quién pasar el tiempo libre. Las canciones y los bailes de cada obra se juegan como partidas de ritmo. Los personajes son de Sui Ishida, autor de Tokyo Ghoul.",
+]
+
 traducido = [
   "La historia completa: todas las rutas, escenas sueltas y finales.",
   "Menús, opciones, guardado, calendario, mapa, avisos y controles.",

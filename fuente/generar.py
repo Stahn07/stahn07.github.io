@@ -131,6 +131,7 @@ for j in juegos:
 <div class="ficha-txt"><h1>{esc(j['titulo'])}</h1>{f"<p class='sub'>{esc(j['subtitulo'])}</p>" if j['subtitulo'] else ""}<p>{esc(j['resumen'])}</p>
 <p class="acciones">{boton(j)}<a class="boton claro" href="#instalar">Cómo se instala</a></p><p class="nota">{rico(j.get('nota', 'El parche no incluye el juego.'))}</p></div></section>
 <dl class="datos banda">{"".join(f"<div><dt>{a}</dt><dd>{esc(b)}</dd></div>" for a, b in datos)}</dl>
+<section class="banda dos sinopsis"><h2>De qué va</h2><div>{"".join(f"<p>{rico(p)}</p>" for p in j['descripcion'])}</div></section>
 <section class="banda pareja"><div><h2>Qué está en castellano</h2>{lista(j['traducido'], 'si')}</div>{pend}</section>
 {capturas}
 <section class="franja" id="instalar"><div class="banda"><div class="pareja necesitas"><div><h2>Qué necesitas</h2>{lista(j['necesitas'])}</div><div><h2>Cómo quitarlo</h2><p>{rico(j['quitar'])}</p></div></div>

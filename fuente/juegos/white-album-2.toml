@@ -15,6 +15,13 @@ derechos = "© AQUAPLUS / Leaf"
 archivo = "WA2-castellano-v1.0.zip"
 etiqueta = "white-album-2-v1.0"
 
+# De qué va el juego, sin destripar nada: solo el punto de partida. Un párrafo por línea.
+descripcion = [
+  "Finales de otoño, último curso de instituto. Falta poco para el festival y el Club de Música Ligera se ha quedado casi sin miembros. Un estudiante que ensaya con la guitarra se empeña en reunir un grupo a tiempo para tocar.",
+  "A partir de ahí es un drama romántico para adultos, largo y con mucho peso de la música y del invierno. Se lee casi todo el tiempo y tus decisiones llevan a finales distintos.",
+  "No hace falta haber jugado al primer White Album: la historia y los protagonistas son otros. Special Contents reúne historias y extras añadidos; déjalo para cuando termines el juego.",
+]
+
 traducido = [
   "El guion completo del juego y de Special Contents.",
   "Menús, mensajes del programa, letreros e imágenes con texto.",
