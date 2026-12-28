@@ -30,7 +30,10 @@ traducido = [
   "Menús, habilidades, objetos, equipo y enemigos.",
   "377 imágenes con texto: menús, rótulos y carteles.",
 ]
-pendiente = []
+pendiente = [
+  "Los nombres propios de varias armas, como Gaia Claw o Holy Heart, que se quedan como en el original.",
+  "El rótulo «Sketch» de unos bocetos.",
+]
 necesitas = [
   "El juego en su versión oficial en español, «Theia ESP Orihalcon V2-08». Es gratuito y se descarga en [la página oficial](https://missingseven.itch.io/theia#download).",
   "Tenerlo extraído del .rar. El parche solo funciona sobre esa versión.",
