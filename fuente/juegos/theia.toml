@@ -1,0 +1,63 @@
+titulo = "THEIA – The Crimson Eclipse"
+subtitulo = "Orihalcon Edition"
+resumen = "El juego completo en español de España: diálogos, menús, tutoriales e imágenes, con instalador para Windows y Linux. El juego es gratuito."
+corto = "Traducción completa"
+plataformas = ["PC"]
+genero = "Rol japonés"
+estudio = "MissingSeven"
+lineas = 17732
+color = "#4b2a6b"
+# Ilustración y logotipo del propio juego en img/juegos/theia.webp. «encuadre» es la parte que se ve en la portada.
+encuadre = "50% 0%"
+# Lo mismo para la ilustración de la ficha, img/arte/theia.webp.
+encuadre_ficha = "60% 45%"
+derechos = "© MissingSeven y los autores de sus recursos"
+archivo = "THEIA-castellano-v1.0.zip"
+etiqueta = "theia-v1.0"
+
+traducido = [
+  "Todos los diálogos, tutoriales y libros del juego.",
+  "Menús, habilidades, objetos, equipo y enemigos.",
+  "377 imágenes con texto: menús, rótulos y carteles.",
+]
+pendiente = []
+necesitas = [
+  "El juego en su versión oficial en español, «Theia ESP Orihalcon V2-08». Es gratuito y se descarga en [la página de MissingSeven](https://missingseven.itch.io/theia).",
+  "Tenerlo extraído del .rar. El parche solo funciona sobre esa versión.",
+]
+
+quitar = "Ejecuta `Instalar.exe --restaurar` o `./instalar-linux --restaurar \"/ruta/al/juego\"` desde una terminal. Vuelve al español oficial."
+probado = [
+  "El instalador de Linux, sobre la descarga oficial: instala la traducción y también vuelve atrás.",
+  "El instalador de Windows, con Wine.",
+  "Escenas, menús y combates sueltos del juego traducido, en Linux y Android.",
+]
+sin_probar = [
+  "El instalador en un Windows real.",
+  "Una partida entera de principio a fin.",
+  "Partidas guardadas en la versión oficial.",
+]
+avisos = [
+  "Si las letras se ven borrosas o raras, a tu sistema le falta la fuente MS Gothic. Instala las «Game Fonts» de la página del juego.",
+  "Si el instalador dice que un archivo no es el de la versión V2-08, descarga el juego otra vez y repite.",
+]
+creditos = "Juego: MissingSeven. Traducción al inglés: CrawlingChaox, Reem, Why Bother, SognatoreRadicale y MissingSeven. Traducción oficial al español: Pizus; este parche se instala sobre ella."
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Copia la carpeta extraída dentro de la carpeta del juego, donde está `RPG_RT.exe`.",
+  "Abre `Instalar.exe`. Si no encuentra el juego, arrastra su carpeta a la ventana.",
+]
+[[instalar]]
+donde = "Linux"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Theia ESP Orihalcon V2-08\"`.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2026-12-28"
+cambios = "Primera versión pública."

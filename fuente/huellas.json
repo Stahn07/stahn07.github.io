@@ -10,5 +10,9 @@
  "jackjeanne-es-parche-2026-12-28.zip": {
   "bytes": 62335526,
   "sha256": "7cbee0bd313cb886e9481870f7f7ba8dc4966d2ea8414d03518ca0ef84006505"
+ },
+ "THEIA-castellano-v1.0.zip": {
+  "bytes": 6430641,
+  "sha256": "9f689664c6761b999797f85073b4a6bac8f0d706984eb17e243474dfeec1e94c"
  }
 }
