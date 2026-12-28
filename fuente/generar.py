@@ -61,6 +61,7 @@ def pagina(titulo, desc, cuerpo, base="", ruta="", imagen="portada.jpg", estilo=
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#000000">
 <title>{esc(titulo)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}">{og}
