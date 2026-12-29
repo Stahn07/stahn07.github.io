@@ -13,6 +13,7 @@ color = "#0f4c8a"
 encuadre = "0% 0%"
 # Pantalla de título del juego, ampliada, en img/arte/seraphic-blue.webp.
 encuadre_ficha = "40% 0%"
+encuadre_movil = "40% 40%"
 derechos = "© Tempura y su equipo"
 archivo = "SeraphicBlue-castellano-v1.1.zip"
 etiqueta = "seraphic-blue-v1.1"

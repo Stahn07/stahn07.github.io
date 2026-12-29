@@ -59,3 +59,4 @@ code{background:var(--cod);color:var(--ink);padding:.08em .36em;border-radius:5p
 @media(max-width:820px){.sinopsis{grid-template-columns:minmax(0,1fr)}.portada{width:min(240px,70%);margin-inline:auto}.titular,.dos,.pareja,.ficha-cab{grid-template-columns:minmax(0,1fr)}.titular p{font-size:18px}.ficha-cab>img{height:auto;min-height:0;aspect-ratio:16/10}.ficha-txt{padding:28px 20px 32px}.guias{grid-template-columns:minmax(0,1fr)}.dos{gap:12px}}
 @media(max-width:640px){.carteles{grid-template-columns:minmax(0,1fr)}.cartel img{aspect-ratio:1}.novedades a{grid-template-columns:72px minmax(0,1fr)}.cuando{grid-column:2;margin-top:-14px}.marca span{display:none}.barra nav{gap:4px 16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:820px){.ficha-cab>img{object-position:var(--movil)!important}}

@@ -128,7 +128,7 @@ for j in juegos:
     avisos = f"<h3>Ten en cuenta</h3>{lista(j['avisos'])}" if j["avisos"] else ""
     creditos = f"<h2>Créditos</h2><p>{rico(j['creditos'])}</p>" if j.get("creditos") else ""
     versiones = "".join(f"<li><b>{nombre_version(x['version'])}</b><span>{fecha(x['fecha']) + '. ' if '/' not in x['version'] else ''}{rico(x['cambios'])}</span></li>" for x in j["versiones"])
-    cuerpo = f"""<section class="ficha-cab"><img src="../{v(j['arte'])}" alt="Ilustración oficial de {esc(j['titulo'])}" style="object-position:{j['encuadre_ficha']}">
+    cuerpo = f"""<section class="ficha-cab"><img src="../{v(j['arte'])}" alt="Ilustración oficial de {esc(j['titulo'])}" style="object-position:{j['encuadre_ficha']};--movil:{j.get('encuadre_movil', j['encuadre_ficha'])}">
 <div class="ficha-txt"><h1>{esc(j['titulo'])}</h1>{f"<p class='sub'>{esc(j['subtitulo'])}</p>" if j['subtitulo'] else ""}<p>{esc(j['resumen'])}</p>
 <p class="acciones">{boton(j)}<a class="boton claro" href="#instalar">Cómo se instala</a></p><p class="nota">{rico(j.get('nota', 'El parche no incluye el juego.'))}</p></div></section>
 <dl class="datos banda">{"".join(f"<div><dt>{a}</dt><dd>{esc(b)}</dd></div>" for a, b in datos)}</dl>
