@@ -1,6 +1,7 @@
 titulo = "White Album 2"
 subtitulo = "Extended Edition y Special Contents"
 resumen = "Guion completo, menús, imágenes, voces de fondo y vídeos en castellano, con instalador para Windows y Linux."
+nota = "El parche no incluye el juego. No funciona con White Album 2 Visual Enhanced."
 corto = "Traducción completa"
 plataformas = ["PC"]
 genero = "Novela visual para mayores de 18 años"
@@ -48,7 +49,7 @@ del_ingles = [
 # Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
 apoyo = "White Album 2 es obra de Leaf y AQUAPLUS. Si vas a jugar con esta traducción, hazlo con un juego comprado: es la mejor forma de agradecerles su trabajo y de que sigan apostando por historias como esta. Y si te gusta, recomiéndalo."
 necesitas = [
-  "El juego original japonés, instalado.",
+  "El juego original japonés para PC, White Album 2 Extended Edition, instalado. White Album 2 Visual Enhanced, la edición nueva de Steam, no sirve: el parche no funciona con ella.",
   "El [parche inglés de MAO v2.1.0](https://mao-tls.github.io/white-album-2/), ya instalado. Este parche se aplica encima.",
   "Unos 700 MB libres, y 1,3 GB más si quieres los vídeos.",
   "Para los vídeos, `ffmpeg`. En Windows sirve el que descarga el «Movie Patcher» del parche inglés.",
