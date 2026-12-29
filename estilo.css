@@ -66,3 +66,4 @@ code{background:var(--cod);color:var(--ink);padding:.08em .36em;border-radius:5p
 @media(max-width:820px){.ficha-cab>img{object-position:var(--movil)!important}}
 @media(max-width:820px){.apoyo{grid-template-columns:minmax(0,1fr);padding:22px 20px}}
 .extra .boton{background:var(--ink);color:var(--bg)}.extra p{max-width:62ch}.extra .nota{font-size:16px;margin-top:10px}
+.extra .sistemas{margin-top:28px}.extra .sistemas>div{background:#16141c}.extra .sistemas .boton{white-space:normal}.extra .sistemas .pasos{margin-top:18px}.extra .pareja{gap:20px 64px}.extra .pareja h3{margin-top:0}

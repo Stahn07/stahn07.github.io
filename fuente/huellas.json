@@ -42,5 +42,13 @@
  "SeraphicBlue-registro-mensajes-v1.0.zip": {
   "bytes": 6834518,
   "sha256": "a20d11704ddb282f29f368d5803916bc63242613a72a285a2e525dc01b97b557"
+ },
+ "SeraphicBlue-registro-mensajes-Windows-v1.0.zip": {
+  "bytes": 6423368,
+  "sha256": "4572ecd72d7ee0d6af5afe62cd62745cbb82e6ae675288ef4f135dec9b78293d"
+ },
+ "SeraphicBlue-registro-mensajes-Linux-v1.0.zip": {
+  "bytes": 6793378,
+  "sha256": "056e71b00dfde3ea7ebc63cd1ae68fd91a48e59c391a1fa02a8ad21216fd1f53"
  }
 }
