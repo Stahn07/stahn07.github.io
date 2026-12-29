@@ -99,14 +99,27 @@ novedades = sorted(((x, j) for j in juegos for x in j["versiones"]), key=lambda 
 novedades = "".join(f"""<li><a href="juegos/{j['id']}.html"><img src="{v(j['img'])}" alt="" width="72" height="72" loading="lazy"><span><b>{esc(j['titulo'])}</b><span>{rico(x['cambios'])}</span></span><span class="cuando">{nombre_version(x['version']) + ' · ' if '/' not in x['version'] else ''}{fecha(x['fecha'])}</span></a></li>""" for x, j in novedades)
 donde = "".join(f"""<li><a href="juegos/{j['id']}.html#instalar"><b>{esc(j['titulo'])}</b><span>{esc(', '.join(i['donde'] for i in j['instalar']))}</span></a></li>""" for j in juegos)
 preguntas = "".join(f"<details><summary>{esc(q['p'])}</summary><p>{rico(q['r'])}</p></details>" for q in sitio["preguntas"])
-total = sum(j["lineas"] for j in juegos) // 1000 * 1000
+# Totales de la columna de Novedades: suman lo que pone cada ficha, redondeado hacia abajo.
+suma = lambda clave, paso: sum(j[clave] for j in juegos) // paso * paso
+palabras = suma("palabras", 1)
+QUIJOTE = 383641  # palabras de las dos partes, según el texto del Proyecto Gutenberg
+cifras = [
+    (f"{palabras // 100000 / 10:.1f}".replace(".", ",") + " millones", f"de palabras en castellano, como leer el Quijote {palabras // QUIJOTE} veces"),
+    (miles(suma("lineas", 1000)), f"líneas de texto entre los {len(juegos)} juegos"),
+    (miles(suma("imagenes", 100)), "imágenes traducidas: menús, rótulos, carteles y créditos"),
+    (miles(suma("subtitulos", 100)), "subtítulos para vídeos, voces de fondo y grabaciones"),
+]
+cifras = "".join(f"<li><b>{a}</b><span>{esc(b)}</span></li>" for a, b in cifras)
+mayor = max(j["palabras"] for j in juegos)
+barras = "".join(f"""<li><a href="juegos/{j['id']}.html"><span>{esc(j['titulo'])}</span><span class="valor">{miles(round(j['palabras'], -3))}</span><i style="width:{j['palabras'] / mayor * 100:.1f}%"></i></a></li>""" for j in sorted(juegos, key=lambda j: -j["palabras"]))
 portada = f"""<section class="inicio banda">
 <div class="titular"><h1>{esc(sitio['titular'])}</h1><p>{esc(sitio['entradilla'])}</p></div>
 <div class="carteles" id="traducciones">{carteles}</div>
 </section>
-<section class="banda dos">
-<div><h2>Novedades</h2><p class="nota">Más de {miles(total)} líneas traducidas entre los {len(juegos)} juegos.</p></div>
+<section class="banda dos nuevo">
+<h2>Novedades</h2>
 <ul class="novedades">{novedades}</ul>
+<aside class="cifras"><h3>En total, más de</h3><ul>{cifras}</ul><h3>Palabras por juego</h3><ul class="barras">{barras}</ul></aside>
 </section>
 <section class="franja" id="instalar"><div class="banda dos">
 <div><h2>Cómo se instala</h2><p>Cada parche trae su propio instalador y un <code>LEEME.txt</code>. En general se hace así:</p></div>

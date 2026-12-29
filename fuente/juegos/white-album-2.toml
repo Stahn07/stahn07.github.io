@@ -6,6 +6,10 @@ plataformas = ["PC"]
 genero = "Novela visual para mayores de 18 años"
 estudio = "Leaf / AQUAPLUS"
 lineas = 71196
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 861270
+imagenes = 198
+subtitulos = 3559
 color = "#1f4487"
 # Imagen oficial en img/juegos/white-album-2.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 22%"

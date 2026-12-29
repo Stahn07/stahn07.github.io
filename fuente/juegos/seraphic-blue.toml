@@ -8,6 +8,10 @@ genero = "Rol japonés para adultos"
 estudio = "Tempura"
 # Ventanas de texto del juego (tools/construir.py, 29/12/2026).
 lineas = 25139
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 221562
+imagenes = 3000
+subtitulos = 0
 color = "#0f4c8a"
 # Portada del manual del Director's Cut, en img/juegos/seraphic-blue.webp.
 encuadre = "0% 0%"

@@ -6,6 +6,10 @@ plataformas = ["Nintendo Switch"]
 genero = "Novela visual con ritmo y gestión"
 estudio = "Broccoli"
 lineas = 84288
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 672915
+imagenes = 81
+subtitulos = 0
 color = "#8f1f5c"
 # Imagen oficial en img/juegos/jack-jeanne.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 50%"

@@ -8,6 +8,10 @@ plataformas = ["PC"]
 genero = "Rol japonés"
 estudio = "MissingSeven"
 lineas = 17732
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 140366
+imagenes = 390
+subtitulos = 0
 color = "#4b2a6b"
 # Ilustración y logotipo oficiales, de missingseven.itch.io/theia, en img/juegos/theia.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 100%"

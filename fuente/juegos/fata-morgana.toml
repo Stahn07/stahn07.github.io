@@ -8,6 +8,10 @@ plataformas = ["PC", "Android"]
 genero = "Novela visual"
 estudio = "Novectacle"
 lineas = 42373
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 483263
+imagenes = 112
+subtitulos = 13
 color = "#8e1431"
 # Imagen oficial en img/juegos/fata-morgana.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 100%"
