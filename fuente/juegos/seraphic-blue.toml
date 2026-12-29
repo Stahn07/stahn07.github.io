@@ -1,0 +1,81 @@
+titulo = "Seraphic Blue"
+subtitulo = "Director's Cut"
+resumen = "Traducción al español de España hecha a partir del guion japonés, con la versión inglesa solo como apoyo."
+nota = "El parche no incluye el juego, que es gratuito: se instala sobre la [versión inglesa, de eplipswich](https://archive.org/details/rmn-game-2727-seraphic-blue-english)."
+corto = "Juego completo"
+plataformas = ["PC"]
+genero = "Rol japonés para adultos"
+estudio = "Tempura"
+# Ventanas de texto del juego (tools/construir.py, 29/12/2026).
+lineas = 25139
+color = "#0f4c8a"
+# Portada del manual del Director's Cut, en img/juegos/seraphic-blue.webp.
+encuadre = "0% 0%"
+# Pantalla de título del juego, ampliada, en img/arte/seraphic-blue.webp.
+encuadre_ficha = "40% 0%"
+derechos = "© Tempura y su equipo"
+archivo = "SeraphicBlue-castellano-v1.0.zip"
+etiqueta = "seraphic-blue-v1.0"
+
+descripcion = [
+  "Hace veinte años aparecieron de la nada los demonios: seres de alas negras, más grandes y fuertes que cualquier persona, que atacan a todo el que encuentran. Desde entonces hay cada vez más. Hace diez nació el más temible, Disastia, que causó una devastación sin precedentes.",
+  "Donde hay demonios, hay quien cobra por matarlos. Lake Llandovery, de veintidós años, es cazademonios en una región apartada del Continente Oriental. Se crio en un orfanato, tiene mal genio y no mueve un dedo si no hay un encargo de por medio.",
+  "Convaleciente y con una cuenta sin pagar, está en la clínica de un médico de Turku, una ciudad pequeña que ya no se atreve a salir a la calle: los demonios rondan sus casas y el bosque de al lado. Para saldar la deuda, Lake acepta limpiar la zona.",
+  "En el bosque se topa con algo muy distinto: un niño desconocido, risueño y cruel, que juega con él como con un insecto. Cuando Lake ya no tiene escapatoria, lo salva una mujer de pelo azul con dos alas blancas a la espalda. Un ángel, algo que para casi todos solo existe en los cuentos.",
+  "Nadie sabe quién es ella ni de dónde ha salido. Lake solo quería cobrar y seguir su camino, pero buscar respuestas los lleva a emprender juntos un viaje entre secretos, conspiraciones y personas dispuestas a todo por aquello en lo que creen. También ellos tendrán que decidir si aceptan su destino o se rebelan contra él.",
+]
+
+traducido = [
+  "Todos los diálogos y escenas.",
+  "Menús, objetos, habilidades, enemigos, glosario y cronología.",
+  "Unas 3.000 imágenes con texto: títulos, rótulos, menús y créditos.",
+  "El manual del juego: 31 páginas, con capturas en castellano.",
+]
+pendiente = [
+  "Los rótulos en inglés que ya tenía el original japonés: el menú del título (Birth of Blue, Return to Blue, Away from Blue) y siglas como HP, TP o ATK.",
+]
+necesitas = [
+  "El juego en su versión inglesa, «Seraphic Blue English.zip» (194 MB). Es gratuito y está en [el archivo de rpgmaker.net](https://archive.org/details/rmn-game-2727-seraphic-blue-english), en la carpeta `2727/downloads`. El parche solo funciona sobre esa versión.",
+  "[EasyRPG Player](https://easyrpg.org/player/downloads/), gratuito: es el programa con el que se ha probado la traducción.",
+  "Si prefieres el `RPG_RT.exe` que trae el juego, instala antes el [paquete RTP de RPG Maker 2000](https://www.rpgmakerweb.com/run-time-package).",
+]
+
+quitar = "Ejecuta `Instalar.exe --restaurar` o `./instalar-linux --restaurar \"/ruta/al/juego\"` desde una terminal. Vuelve a la versión inglesa."
+probado = [
+  "El instalador de Linux, sobre la descarga pública: instala la traducción y también vuelve atrás.",
+  "El instalador de Windows, con Wine: solo la instalación.",
+  "Menús, tiendas, combates y escenas sueltas, con EasyRPG Player en Linux.",
+  "Con el `RPG_RT.exe` original, el arranque y los diálogos, en Linux con Proton.",
+]
+sin_probar = [
+  "El instalador y el juego en un Windows real.",
+  "Una partida entera de principio a fin.",
+  "Partidas guardadas en la versión inglesa.",
+]
+avisos = [
+  "Tiene violencia, crueldad, sexo, maltrato y suicidio. Su autor pide tenerlo en cuenta, sobre todo si tienes 15 años o menos.",
+  "Al extraer el juego, tu programa puede quejarse de dos nombres de archivo raros (Ep30… y Ep37…). No afecta al parche.",
+  "Para jugar en Android, instala el parche en un PC y copia la carpeta ya traducida a la de EasyRPG Player.",
+]
+creditos = "Juego: Tempura (Sakaki) y su equipo; dibujos de personajes de Chocorata. Traducción al inglés: eplipswich, con corrección de kumada; este parche se instala sobre ella."
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Copia la carpeta extraída dentro de la carpeta del juego, donde está `RPG_RT.exe`.",
+  "Abre `Instalar.exe`. Si no encuentra el juego, arrastra su carpeta a la ventana.",
+  "Copia el `Player.exe` de EasyRPG en la carpeta del juego y ábrelo.",
+]
+[[instalar]]
+donde = "Linux"
+pasos = [
+  "Cierra el juego y extrae el .zip entero.",
+  "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Seraphic Blue English\"`.",
+  "Abre la carpeta del juego con EasyRPG Player.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2026-12-29"
+cambios = "Primera versión pública."
