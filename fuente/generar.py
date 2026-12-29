@@ -125,6 +125,7 @@ for j in juegos:
     datos = [("Plataforma", ", ".join(j["plataformas"])), ("Versión", actual["version"]), ("Líneas traducidas", miles(j["lineas"])), ("Género", j["genero"]), ("Estudio", j["estudio"])]
     instalar = "".join(f"<div><h3>{esc(i['donde'])}</h3><ol class='pasos'>" + "".join(f"<li>{rico(p)}</li>" for p in i["pasos"]) + "</ol></div>" for i in j["instalar"])
     pend = f'<div><h2>Qué no está en castellano</h2>{lista(j["pendiente"], "no")}</div>' if j["pendiente"] else ""
+    origen = f'<section class="banda pareja"><div><h2>Traducido del japonés</h2>{lista(j["del_japones"])}</div><div><h2>Traducido del inglés</h2>{lista(j["del_ingles"])}</div></section>\n' if j.get("del_japones") and j.get("del_ingles") else ""
     avisos = f"<h3>Ten en cuenta</h3>{lista(j['avisos'])}" if j["avisos"] else ""
     creditos = f"<h2>Créditos</h2><p>{rico(j['creditos'])}</p>" if j.get("creditos") else ""
     versiones = "".join(f"<li><b>{nombre_version(x['version'])}</b><span>{fecha(x['fecha']) + '. ' if '/' not in x['version'] else ''}{rico(x['cambios'])}</span></li>" for x in j["versiones"])
@@ -134,7 +135,7 @@ for j in juegos:
 <dl class="datos banda">{"".join(f"<div><dt>{a}</dt><dd>{esc(b)}</dd></div>" for a, b in datos)}</dl>
 <section class="banda sinopsis"><figure class="portada"><img class="luz" src="../{v(j['img'])}" alt="" aria-hidden="true"><img src="../{v(j['img'])}" alt="Portada oficial de {esc(j['titulo'])}"></figure><div><h2>De qué va</h2>{"".join(f"<p>{rico(p)}</p>" for p in j['descripcion'])}</div></section>
 <section class="banda pareja"><div><h2>Qué está en castellano</h2>{lista(j['traducido'], 'si')}</div>{pend}</section>
-{capturas}
+{origen}{capturas}
 <section class="franja" id="instalar"><div class="banda"><div class="pareja necesitas"><div><h2>Qué necesitas</h2>{lista(j['necesitas'])}</div><div><h2>Cómo quitarlo</h2><p>{rico(j['quitar'])}</p></div></div>
 <h2>Instalación</h2><div class="sistemas">{instalar}</div></div></section>
 <section class="banda pareja"><div><h2>Qué se ha probado</h2>{lista(j['probado'], 'si')}{avisos}</div><div><h2>Qué falta por probar</h2>{lista(j['sin_probar'], 'no')}</div></section>

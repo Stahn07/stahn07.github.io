@@ -31,6 +31,16 @@ traducido = [
   "Subtítulos para las once grabaciones de audio que incluye el parche inglés.",
 ]
 pendiente = ["Las dos novelas digitales que acompañan al parche inglés: no van en este parche."]
+# De qué idioma sale cada parte. Es opcional: sin estas dos listas, el apartado no sale en la ficha.
+del_japones = [
+  "El guion del juego y de Special Contents, línea a línea, con el inglés de MAO como apoyo. Si no coincidían, mandaba el japonés.",
+  "Los nombres, los términos y la forma de tratarse de los personajes.",
+  "Los letreros y carteles que el parche inglés dejó en japonés.",
+]
+del_ingles = [
+  "Los subtítulos de los vídeos, de las voces de fondo y de las once grabaciones de audio. No se han cotejado con las voces japonesas, así que pueden arrastrar algún error del inglés.",
+  "La mayor parte de los menús.",
+]
 necesitas = [
   "El juego original japonés, instalado.",
   "El [parche inglés de MAO v2.1.0](https://mao-tls.github.io/white-album-2/), ya instalado. Este parche se aplica encima.",
