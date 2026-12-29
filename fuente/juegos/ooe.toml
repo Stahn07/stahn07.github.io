@@ -1,0 +1,89 @@
+titulo = "Ooe"
+subtitulo = "大穢"
+resumen = "La historia completa, los menús y 849 imágenes en castellano, con el tono de la época. Traducido del japonés. Se instala como mod."
+nota = "El parche no incluye el juego."
+corto = "Historia, menús e imágenes"
+plataformas = ["Nintendo Switch"]
+genero = "Novela visual de misterio para mayores de 18 años"
+estudio = "ADELTA / HuneX"
+# Líneas con texto de tl/es, sin contar las que solo llevan puntos o signos (40.730 en total).
+lineas = 38356
+# Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
+palabras = 378536
+imagenes = 849
+subtitulos = 149
+color = "#1d5c52"
+# Icono oficial del juego (dramaticcreate.com/owen), en img/juegos/ooe.webp.
+encuadre = "0% 50%"
+# Ilustración de los invitados, la misma que usa Nintendo en su tienda, en img/arte/ooe.webp.
+encuadre_ficha = "50% 40%"
+encuadre_movil = "50% 40%"
+derechos = "© adelta / dramatic create"
+archivo = "Ooe-castellano-v1.0.zip"
+etiqueta = "ooe-v1.0"
+
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
+descripcion = [
+  "Japón, 1955. La guerra terminó hace diez años, pero sus heridas siguen abiertas. Osaki trabaja en una agencia de detectives y recibe un encargo poco corriente: asistir, en nombre de un cliente, al oficio de difuntos por el segundo aniversario de la muerte de una actriz, An Ooe.",
+  "La ceremonia se celebra en la isla de Ooe, un pedazo de tierra perdido en alta mar, más allá de Hachijo. Allí no queda más que un pueblo de pescadores abandonado.",
+  "Desde que llega, nada encaja. Nadie ha visto nunca al anfitrión. Los demás invitados se miran con miedo y con desprecio, como si se conocieran de algo que ninguno quiere contar. Y el barco que tenía que llevarlos de vuelta no aparece.",
+  "Son diez hombres atrapados en una isla sin salida: un detective y nueve personas con algo que esconder. Para salir de allí, Osaki tendrá que averiguar qué los une, qué le ocurrió de verdad a la actriz y en quién puede confiar.",
+]
+
+traducido = [
+  "La historia completa: todas las rutas, los finales y los extras.",
+  "Los menús y los mensajes del juego.",
+  "849 imágenes con texto: menús, fichas, documentos, cartas y letreros.",
+  "La letra de las cuatro canciones de los finales, en subtítulos.",
+  "Todo está traducido del japonés. El inglés solo ha servido de apoyo.",
+]
+pendiente = [
+  "Las voces, que solo están en japonés en todas las versiones.",
+  "Los créditos que van dentro de los vídeos finales, en japonés y en inglés.",
+]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "Ooe es obra de Rinko Kurosawa y su sello, ADELTA, y a Switch la ha llevado HuneX. Si vas a jugar con esta traducción, compra el juego: es la mejor forma de agradecerles su trabajo y de que sigan llegando fuera de Japón historias así. Y si te gusta, recomiéndalo."
+necesitas = [
+  "Tu copia del juego, en la versión 1.0.0.",
+  "El RomFS del juego, extraído de tu copia.",
+  "Un emulador o una consola que admita mods, y unos 3 GB libres.",
+  "En Linux y Mac, `xdelta3`. En Windows ya viene incluido.",
+]
+
+quitar = "Borra la carpeta `ooe-es` de la carpeta de mods. Los archivos del juego no se tocan."
+probado = [
+  "El texto en castellano, en un emulador para Android.",
+  "Los dos instaladores, el de Windows con Wine en Linux: el resultado es idéntico al esperado.",
+]
+sin_probar = [
+  "Las imágenes en castellano dentro del juego.",
+  "El instalador en un Windows de verdad y en Mac.",
+  "Una consola con Atmosphère.",
+  "Una partida completa de principio a fin: puede haber erratas o algún texto que no quepa.",
+]
+avisos = [
+  "Deja el juego en inglés: la traducción sustituye a ese idioma.",
+  "Si el juego se actualiza, puede que haga falta un parche nuevo.",
+]
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Extrae el .zip entero.",
+  "Arrastra la carpeta del RomFS, la que contiene `Data`, encima de `aplicar.bat`.",
+  "Copia la carpeta `ooe-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego y déjalo en inglés.",
+]
+[[instalar]]
+donde = "Linux y Mac"
+pasos = [
+  "Extrae el .zip, abre una terminal en la carpeta y ejecuta `./aplicar.sh /ruta/al/romfs`.",
+  "Copia la carpeta `ooe-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego y déjalo en inglés.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2026-12-29"
+hora = "15:02"
+cambios = "Primera versión pública."

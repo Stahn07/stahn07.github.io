@@ -6,7 +6,7 @@ nombre = "dexae"
 usuario = "Stahn07"
 
 # Orden en la portada (nombre del fichero en fuente/juegos/, sin .toml)
-juegos = ["fata-morgana", "white-album-2", "jack-jeanne", "theia", "seraphic-blue"]
+juegos = ["fata-morgana", "white-album-2", "jack-jeanne", "theia", "seraphic-blue", "ooe"]
 
 titular = "Juegos para leer con calma, en castellano"
 entradilla = "Traducciones no oficiales y gratuitas de juegos con mucha historia. En cada ficha pone qué está traducido, qué falta y dónde se ha probado."

@@ -13,7 +13,7 @@ imagenes = 198
 subtitulos = 3559
 color = "#1f4487"
 # Imagen oficial en img/juegos/white-album-2.webp. «encuadre» es la parte que se ve en la portada.
-encuadre = "50% 22%"
+encuadre = "50% 0%"
 # Lo mismo para el artwork de la ficha, img/arte/white-album-2.webp.
 encuadre_ficha = "50% 50%"
 derechos = "© AQUAPLUS / Leaf"

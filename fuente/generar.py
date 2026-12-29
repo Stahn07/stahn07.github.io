@@ -89,6 +89,8 @@ def pagina(titulo, desc, cuerpo, base="", ruta="", imagen="portada.jpg", estilo=
 def boton(j):
     if not REPO:
         return f'<span class="boton apagado">Descarga pendiente de publicar</span>'
+    if j.get("enlace"):  # descarga alojada fuera de GitHub
+        return f'<a class="boton" href="{esc(j["enlace"])}" rel="noreferrer">Descargar el parche ({j["mb"]})</a>'
     return f'<a class="boton" href="{REPO}/releases/download/{j["etiqueta"]}/{j["archivo"]}">Descargar el parche ({j["mb"]})</a>'
 
 # --- Portada ---------------------------------------------------------------------
