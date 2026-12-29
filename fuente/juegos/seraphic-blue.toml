@@ -14,8 +14,8 @@ encuadre = "0% 0%"
 # Pantalla de título del juego, ampliada, en img/arte/seraphic-blue.webp.
 encuadre_ficha = "40% 0%"
 derechos = "© Tempura y su equipo"
-archivo = "SeraphicBlue-castellano-v1.0.zip"
-etiqueta = "seraphic-blue-v1.0"
+archivo = "SeraphicBlue-castellano-v1.1.zip"
+etiqueta = "seraphic-blue-v1.1"
 
 descripcion = [
   "Hace veinte años aparecieron de la nada los demonios: seres de alas negras, más grandes y fuertes que cualquier persona, que atacan a todo el que encuentran. Desde entonces hay cada vez más. Hace diez nació el más temible, Disastia, que causó una devastación sin precedentes.",
@@ -32,7 +32,7 @@ traducido = [
   "El manual del juego: 31 páginas, con capturas en castellano.",
 ]
 pendiente = [
-  "Los rótulos en inglés que ya tenía el original japonés: el menú del título (Birth of Blue, Return to Blue, Away from Blue) y siglas como HP, TP o ATK.",
+  "Los rótulos en inglés que ya tenía el original japonés: el menú del título (Birth of Blue, Return to Blue, Away from Blue) y algunas siglas del combate, como WT o ATKWT, que explica el manual.",
 ]
 necesitas = [
   "El juego en su versión inglesa, «Seraphic Blue English.zip» (194 MB). Es gratuito y está en [el archivo de rpgmaker.net](https://archive.org/details/rmn-game-2727-seraphic-blue-english), en la carpeta `2727/downloads`. El parche solo funciona sobre esa versión.",
@@ -73,6 +73,11 @@ pasos = [
   "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Seraphic Blue English\"`.",
   "Abre la carpeta del juego con EasyRPG Player.",
 ]
+
+[[versiones]]
+version = "1.1"
+fecha = "2026-12-29"
+cambios = "Las siglas de los atributos (PV, PT, ATQ…) y los datos de las habilidades, en castellano. Corregidas 21 descripciones que se montaban sobre otra casilla. Se instala encima de la 1.0."
 
 [[versiones]]
 version = "1.0"
