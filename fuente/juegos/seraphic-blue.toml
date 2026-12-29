@@ -15,8 +15,8 @@ encuadre = "0% 0%"
 encuadre_ficha = "40% 0%"
 encuadre_movil = "40% 40%"
 derechos = "© Tempura y su equipo"
-archivo = "SeraphicBlue-castellano-v1.1.zip"
-etiqueta = "seraphic-blue-v1.1"
+archivo = "SeraphicBlue-castellano-v1.2.zip"
+etiqueta = "seraphic-blue-v1.2"
 
 descripcion = [
   "Hace veinte años aparecieron de la nada los demonios: seres de alas negras, más grandes y fuertes que cualquier persona, que atacan a todo el que encuentran. Desde entonces hay cada vez más. Hace diez nació el más temible, Disastia, que causó una devastación sin precedentes.",
@@ -74,6 +74,11 @@ pasos = [
   "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Seraphic Blue English\"`.",
   "Abre la carpeta del juego con EasyRPG Player.",
 ]
+
+[[versiones]]
+version = "1.2"
+fecha = "2026-12-29"
+cambios = "Repaso de todo el juego leyéndolo solo en castellano, para quitar lo que sonaba a traducción literal: unos 2.000 textos de diálogos, fichas y glosario, unas 400 imágenes y unos 200 párrafos del manual. Algunas habilidades, enemigos y objetos cambian de nombre. Se instala encima de la 1.0 o la 1.1; conserva la carpeta «Copia de la versión inglesa»."
 
 [[versiones]]
 version = "1.1"
