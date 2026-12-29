@@ -53,7 +53,6 @@ sin_probar = [
   "Partidas guardadas en la versión inglesa.",
 ]
 avisos = [
-  "Tiene violencia, crueldad, sexo, maltrato y suicidio. Su autor pide tenerlo en cuenta, sobre todo si tienes 15 años o menos.",
   "Al extraer el juego, tu programa puede quejarse de dos nombres de archivo raros (Ep30… y Ep37…). No afecta al parche.",
   "Para jugar en Android, instala el parche en un PC y copia la carpeta ya traducida a la de EasyRPG Player.",
 ]
