@@ -78,7 +78,7 @@ pasos = [
 [[versiones]]
 version = "1.1"
 fecha = "2026-12-29"
-cambios = "Las siglas de los atributos (PV, PT, ATQ…) y los datos de las habilidades, en castellano. Corregidas 21 descripciones que se montaban sobre otra casilla. Se instala encima de la 1.0."
+cambios = "En castellano las siglas de los atributos (PV, PT, ATQ…), los datos de las habilidades y las palabras inglesas que quedaban en los menús. Corregidas 21 descripciones que se montaban sobre el número de página. Se instala encima de la 1.0."
 
 [[versiones]]
 version = "1.0"
