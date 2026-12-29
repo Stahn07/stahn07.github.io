@@ -42,6 +42,12 @@ for j in juegos:
     if j["archivo"] not in huellas:
         raise SystemExit(f"Falta zips/{j['archivo']}: hace falta una vez para calcular su tamaño y su huella.")
     j |= huellas[j["archivo"]]
+    for x in j.get("extras", []):
+        z = RAIZ / "zips" / x["archivo"]
+        if z.exists():
+            with z.open("rb") as f:
+                huellas[x["archivo"]] = {"bytes": z.stat().st_size, "sha256": hashlib.file_digest(f, "sha256").hexdigest()}
+        x |= huellas[x["archivo"]]
     oficial = RAIZ / "img" / "juegos" / f"{j['id']}.webp"
     j["img"] = f"img/juegos/{j['id']}.webp" if oficial.exists() else f"img/portadas/{j['id']}.svg"
     arte = f"img/arte/{j['id']}.webp"
@@ -144,17 +150,21 @@ for j in juegos:
     avisos = f"<h3>Ten en cuenta</h3>{lista(j['avisos'])}" if j["avisos"] else ""
     apoyo = f'<aside class="apoyo"><h2>Apoya a sus creadores</h2><p>{esc(j["apoyo"])}</p></aside>' if j.get("apoyo") else ""
     creditos = f"<h2>Créditos</h2><p>{rico(j['creditos'])}</p>" if j.get("creditos") else ""
+    extras = "".join(f"""<section class="banda pareja extra" id="{x['id']}"><div><h2>{esc(x['titulo'])}</h2>{"".join(f"<p>{rico(p)}</p>" for p in x['texto'])}
+<p class="acciones"><a class="boton" href="{REPO}/releases/download/{x['etiqueta']}/{x['archivo']}">{esc(x['boton'])} ({round(x['bytes'] / 1e6)} MB)</a></p><p class="nota">{rico(x['nota'])}</p><p class="nota">Huella SHA-256:<br><code class="huella">{x['sha256']}</code></p></div>
+<div><h2>{esc(x['donde'])}</h2><ol class="pasos">{"".join(f"<li>{rico(p)}</li>" for p in x['pasos'])}</ol></div></section>
+""" for x in j.get("extras", []))
     versiones = "".join(f"<li><b>{nombre_version(x['version'])}</b><span>{fecha(x['fecha']) + '. ' if '/' not in x['version'] else ''}{rico(x['cambios'])}</span></li>" for x in j["versiones"])
     cuerpo = f"""<section class="ficha-cab"><img src="../{v(j['arte'])}" alt="Ilustración oficial de {esc(j['titulo'])}" style="object-position:{j['encuadre_ficha']};--movil:{j.get('encuadre_movil', j['encuadre_ficha'])}">
 <div class="ficha-txt"><h1>{esc(j['titulo'])}</h1>{f"<p class='sub'>{esc(j['subtitulo'])}</p>" if j['subtitulo'] else ""}<p>{esc(j['resumen'])}</p>
-<p class="acciones">{boton(j)}<a class="boton claro" href="#instalar">Cómo se instala</a></p><p class="nota">{rico(j.get('nota', 'El parche no incluye el juego.'))}</p></div></section>
+<p class="acciones">{boton(j)}<a class="boton claro" href="#instalar">Cómo se instala</a>{"".join(f'<a class="boton claro" href="#{x["id"]}">{esc(x["corto"])}</a>' for x in j.get("extras", []))}</p><p class="nota">{rico(j.get('nota', 'El parche no incluye el juego.'))}</p></div></section>
 <dl class="datos banda">{"".join(f"<div><dt>{a}</dt><dd>{esc(b)}</dd></div>" for a, b in datos)}</dl>
 <section class="banda sinopsis"><figure class="portada"><img class="luz" src="../{v(j['img'])}" alt="" aria-hidden="true"><img src="../{v(j['img'])}" alt="Portada oficial de {esc(j['titulo'])}"></figure><div><h2>De qué va</h2>{"".join(f"<p>{rico(p)}</p>" for p in j['descripcion'])}</div></section>
 <section class="banda pareja"><div><h2>Qué está en castellano</h2>{lista(j['traducido'], 'si')}</div>{pend}</section>
 {origen}{capturas}
 <section class="franja" id="instalar"><div class="banda">{apoyo}<div class="pareja necesitas"><div><h2>Qué necesitas</h2>{lista(j['necesitas'])}</div><div><h2>Cómo quitarlo</h2><p>{rico(j['quitar'])}</p></div></div>
 <h2>Instalación</h2><div class="sistemas">{instalar}</div></div></section>
-<section class="banda pareja"><div><h2>Qué se ha probado</h2>{lista(j['probado'], 'si')}{avisos}</div><div><h2>Qué falta por probar</h2>{lista(j['sin_probar'], 'no')}</div></section>
+{extras}<section class="banda pareja"><div><h2>Qué se ha probado</h2>{lista(j['probado'], 'si')}{avisos}</div><div><h2>Qué falta por probar</h2>{lista(j['sin_probar'], 'no')}</div></section>
 <section class="banda pareja"><div><h2>Versiones</h2><ul class="versiones">{versiones}</ul>{creditos}</div>
 <div><h2>Comprobar la descarga</h2><p><b>{esc(j['archivo'])}</b><br>{j['mb']} ({miles(j['bytes'])} bytes)</p><p>Huella SHA-256:<br><code class="huella">{j['sha256']}</code></p></div></section>"""
     (RAIZ / "juegos" / f"{j['id']}.html").write_text(pagina(f"{j['titulo']} en castellano · {sitio['nombre']}", j["resumen"], cuerpo, "../", f"juegos/{j['id']}.html", f"compartir-{j['id']}.jpg", f"--c:{j['color']}"), "utf-8")

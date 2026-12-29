@@ -19,8 +19,8 @@ encuadre = "0% 0%"
 encuadre_ficha = "40% 0%"
 encuadre_movil = "40% 40%"
 derechos = "© Tempura y su equipo"
-archivo = "SeraphicBlue-castellano-v1.2.zip"
-etiqueta = "seraphic-blue-v1.2"
+archivo = "SeraphicBlue-castellano-v1.3.zip"
+etiqueta = "seraphic-blue-v1.3"
 
 descripcion = [
   "Hace veinte años aparecieron de la nada los demonios: seres de alas negras, más grandes y fuertes que cualquier persona, que atacan a todo el que encuentran. Desde entonces hay cada vez más. Hace diez nació el más temible, Disastia, que causó una devastación sin precedentes.",
@@ -78,6 +78,36 @@ pasos = [
   "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/Seraphic Blue English\"`.",
   "Abre la carpeta del juego con EasyRPG Player.",
 ]
+
+# Descarga opcional: sale en su propio apartado, después de la instalación.
+[[extras]]
+id = "registro"
+corto = "Registro de mensajes (opcional)"
+titulo = "Opcional: registro de mensajes para Android"
+texto = [
+  "Una versión modificada de EasyRPG para RetroArch que apunta lo que dicen los personajes. Si se te escapa una frase, pulsas L1 y la vuelves a leer.",
+  "Guarda los últimos 1.000 mensajes, con quién habla y lo que respondes, e incluye las narraciones que el juego enseña como imagen. Se guarda junto a tu partida.",
+  "El núcleo está compilado con el mismo código que la versión de PC, que sí se ha probado con el juego. En Android todavía falta probarlo.",
+]
+boton = "Descargar el registro"
+archivo = "SeraphicBlue-registro-mensajes-v1.0.zip"
+etiqueta = "registro-mensajes-v1.0"
+nota = "No es una versión oficial de [EasyRPG](https://easyrpg.org). Es software libre (GPL 3): [código fuente](https://github.com/Stahn07/stahn07.github.io/releases/download/registro-mensajes-v1.0/EasyRPG-registro-v1.0-codigo.tar.xz)."
+donde = "Cómo se pone"
+pasos = [
+  "Necesitas el juego con el parche 1.3 ya copiado al aparato y [RetroArch](https://www.retroarch.com) para Android de 64 bits. Descárgalo de su web: en la versión de Google Play puede faltar la opción de instalar núcleos.",
+  "Extrae el .zip y copia `easyrpg_libretro_android.so` a la carpeta `RetroArch/downloads` del almacenamiento interno.",
+  "Copia `registro_imagenes.txt` y `registro_omitir.txt` a la carpeta del juego, donde está `RPG_RT.ldb`.",
+  "En RetroArch, entra en Cargar núcleo > Instalar o restaurar un núcleo y elige ese archivo. Sustituye al núcleo EasyRPG que tuvieras.",
+  "Abre el juego con el núcleo EasyRPG. L1 abre y cierra el registro (en un teclado, la L); arriba y abajo mueven el texto, e izquierda y derecha pasan de página.",
+  "Para quitarlo, descarga otra vez el núcleo EasyRPG desde RetroArch. Actualizar los núcleos también vuelve a poner el oficial.",
+]
+
+[[versiones]]
+version = "1.3"
+fecha = "2026-12-29"
+hora = "15:20"
+cambios = "Nueva revisión de todo el juego contra el guion japonés, escena por escena y personaje por personaje: unos 270 textos corregidos para que cada uno conserve su forma de hablar y su dureza, y 76 imágenes repintadas, entre ellas el mapa de la Superficie. Se instala encima de cualquier versión anterior; conserva la carpeta «Copia de la versión inglesa». Además, un registro de mensajes opcional para Android."
 
 [[versiones]]
 version = "1.2"

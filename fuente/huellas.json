@@ -34,5 +34,13 @@
  "Ooe-castellano-v1.0.zip": {
   "bytes": 219903391,
   "sha256": "9f79ca55c306718880712a81d36b94c224b10e7d62ba8aa2917b855b40a1b4af"
+ },
+ "SeraphicBlue-castellano-v1.3.zip": {
+  "bytes": 11614846,
+  "sha256": "d893f8fe65b44e700496a36caac482e200ba384d5e8510f0a0184f50029b3192"
+ },
+ "SeraphicBlue-registro-mensajes-v1.0.zip": {
+  "bytes": 6834518,
+  "sha256": "a20d11704ddb282f29f368d5803916bc63242613a72a285a2e525dc01b97b557"
  }
 }
