@@ -40,6 +40,8 @@ pendiente = [
   "El texto japonés que forma parte de los dibujos, igual que en la versión inglesa.",
   "Casi todos los títulos de la banda sonora.",
 ]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "Jack Jeanne es obra de Broccoli y Sui Ishida. Si vas a jugar con esta traducción, compra el juego: es la mejor forma de agradecerles su trabajo y de demostrar que aquí también hay público para juegos así. Y si te gusta, recomiéndalo."
 necesitas = [
   "Tu copia del juego en inglés, con la actualización v131072.",
   "El RomFS del juego ya actualizado, extraído de tu copia.",

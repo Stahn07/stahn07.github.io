@@ -45,6 +45,8 @@ del_ingles = [
   "Los subtítulos de los vídeos, de las voces de fondo y de las once grabaciones de audio. No se han cotejado con las voces japonesas, así que pueden arrastrar algún error del inglés.",
   "La mayor parte de los menús.",
 ]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "White Album 2 es obra de Leaf y AQUAPLUS. Si vas a jugar con esta traducción, hazlo con un juego comprado: es la mejor forma de agradecerles su trabajo y de que sigan apostando por historias como esta. Y si te gusta, recomiéndalo."
 necesitas = [
   "El juego original japonés, instalado.",
   "El [parche inglés de MAO v2.1.0](https://mao-tls.github.io/white-album-2/), ya instalado. Este parche se aplica encima.",

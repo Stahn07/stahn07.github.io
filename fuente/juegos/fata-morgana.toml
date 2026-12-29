@@ -40,6 +40,8 @@ pendiente = [
   "Los finales y extras de A Requiem for Innocence, y sus imágenes con texto.",
   "The Seventh Lair y Erasmus.",
 ]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "The House in Fata Morgana es obra de Novectacle, un estudio pequeño. Si vas a jugar con esta traducción, compra el juego: es la mejor forma de agradecerles su trabajo y de que puedan seguir contando historias. Y si ya lo tienes, recomiéndalo o regálaselo a alguien."
 necesitas = [
   "The House in Fata Morgana comprado. A Requiem for Innocence se compra aparte y hace falta para leer esa historia.",
   "El mod [Remaid of Dreams](https://www.fataremaid.com/download), ya instalado. Es gratuito y este parche se aplica encima: sobre el juego de Steam sin el mod no funciona.",

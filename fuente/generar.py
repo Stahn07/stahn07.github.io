@@ -140,6 +140,7 @@ for j in juegos:
     pend = f'<div><h2>Qué no está en castellano</h2>{lista(j["pendiente"], "no")}</div>' if j["pendiente"] else ""
     origen = f'<section class="banda pareja"><div><h2>Traducido del japonés</h2>{lista(j["del_japones"])}</div><div><h2>Traducido del inglés</h2>{lista(j["del_ingles"])}</div></section>\n' if j.get("del_japones") and j.get("del_ingles") else ""
     avisos = f"<h3>Ten en cuenta</h3>{lista(j['avisos'])}" if j["avisos"] else ""
+    apoyo = f'<aside class="apoyo"><h2>Apoya a sus creadores</h2><p>{esc(j["apoyo"])}</p></aside>' if j.get("apoyo") else ""
     creditos = f"<h2>Créditos</h2><p>{rico(j['creditos'])}</p>" if j.get("creditos") else ""
     versiones = "".join(f"<li><b>{nombre_version(x['version'])}</b><span>{fecha(x['fecha']) + '. ' if '/' not in x['version'] else ''}{rico(x['cambios'])}</span></li>" for x in j["versiones"])
     cuerpo = f"""<section class="ficha-cab"><img src="../{v(j['arte'])}" alt="Ilustración oficial de {esc(j['titulo'])}" style="object-position:{j['encuadre_ficha']};--movil:{j.get('encuadre_movil', j['encuadre_ficha'])}">
@@ -149,7 +150,7 @@ for j in juegos:
 <section class="banda sinopsis"><figure class="portada"><img class="luz" src="../{v(j['img'])}" alt="" aria-hidden="true"><img src="../{v(j['img'])}" alt="Portada oficial de {esc(j['titulo'])}"></figure><div><h2>De qué va</h2>{"".join(f"<p>{rico(p)}</p>" for p in j['descripcion'])}</div></section>
 <section class="banda pareja"><div><h2>Qué está en castellano</h2>{lista(j['traducido'], 'si')}</div>{pend}</section>
 {origen}{capturas}
-<section class="franja" id="instalar"><div class="banda"><div class="pareja necesitas"><div><h2>Qué necesitas</h2>{lista(j['necesitas'])}</div><div><h2>Cómo quitarlo</h2><p>{rico(j['quitar'])}</p></div></div>
+<section class="franja" id="instalar"><div class="banda">{apoyo}<div class="pareja necesitas"><div><h2>Qué necesitas</h2>{lista(j['necesitas'])}</div><div><h2>Cómo quitarlo</h2><p>{rico(j['quitar'])}</p></div></div>
 <h2>Instalación</h2><div class="sistemas">{instalar}</div></div></section>
 <section class="banda pareja"><div><h2>Qué se ha probado</h2>{lista(j['probado'], 'si')}{avisos}</div><div><h2>Qué falta por probar</h2>{lista(j['sin_probar'], 'no')}</div></section>
 <section class="banda pareja"><div><h2>Versiones</h2><ul class="versiones">{versiones}</ul>{creditos}</div>
