@@ -78,14 +78,17 @@ pasos = [
 [[versiones]]
 version = "1.2"
 fecha = "2026-12-29"
+hora = "10:33"
 cambios = "Repaso de todo el juego leyéndolo solo en castellano, para quitar lo que sonaba a traducción literal: unos 2.000 textos de diálogos, fichas y glosario, unas 400 imágenes y unos 200 párrafos del manual. Algunas habilidades, enemigos y objetos cambian de nombre. Se instala encima de la 1.0 o la 1.1; conserva la carpeta «Copia de la versión inglesa»."
 
 [[versiones]]
 version = "1.1"
 fecha = "2026-12-29"
+hora = "09:52"
 cambios = "En castellano las siglas (PV, PT, ATQ…), los datos de las habilidades, las iniciales de los estados y las palabras inglesas que quedaban en los menús. Corregidas 21 descripciones que se montaban sobre el número de página. También medio centenar de rótulos de tiendas y lugares que salían cortados, una veintena de imágenes, un centenar de frases y las capturas del manual. Se instala encima de la 1.0; conserva la carpeta «Copia de la versión inglesa»."
 
 [[versiones]]
 version = "1.0"
 fecha = "2026-12-29"
+hora = "08:51"
 cambios = "Primera versión pública."

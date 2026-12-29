@@ -95,7 +95,7 @@ def boton(j):
 carteles = "".join(f"""<a class="cartel" href="juegos/{j['id']}.html" style="--c:{j['color']}">
 <img src="{v(j['img'])}" alt="" style="object-position:{j['encuadre']}">
 <span class="cartel-txt"><b>{esc(j['titulo'])}</b><span>{esc(' · '.join(j['plataformas']))}</span><span class="cartel-estado">{esc(j['corto'])}</span></span></a>""" for j in juegos)
-novedades = sorted(((x, j) for j in juegos for x in j["versiones"]), key=lambda n: n[0]["fecha"], reverse=True)[:6]
+novedades = sorted(((x, j) for j in juegos for x in j["versiones"]), key=lambda n: (n[0]["fecha"], n[0].get("hora", "")), reverse=True)[:6]
 novedades = "".join(f"""<li><a href="juegos/{j['id']}.html"><img src="{v(j['img'])}" alt="" width="72" height="72" loading="lazy"><span><b>{esc(j['titulo'])}</b><span>{rico(x['cambios'])}</span></span><span class="cuando">{nombre_version(x['version']) + ' · ' if '/' not in x['version'] else ''}{fecha(x['fecha'])}</span></a></li>""" for x, j in novedades)
 donde = "".join(f"""<li><a href="juegos/{j['id']}.html#instalar"><b>{esc(j['titulo'])}</b><span>{esc(', '.join(i['donde'] for i in j['instalar']))}</span></a></li>""" for j in juegos)
 preguntas = "".join(f"<details><summary>{esc(q['p'])}</summary><p>{rico(q['r'])}</p></details>" for q in sitio["preguntas"])

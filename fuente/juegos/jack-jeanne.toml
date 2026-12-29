@@ -73,4 +73,5 @@ pasos = [
 [[versiones]]
 version = "28/12/2026"
 fecha = "2026-12-28"
+hora = "17:18"
 cambios = "Primera versión pública."
