@@ -33,7 +33,7 @@ traducido = [
   "El manual del juego: 31 páginas, con capturas en castellano.",
 ]
 pendiente = [
-  "Los rótulos en inglés que ya tenía el original japonés: el menú del título (Birth of Blue, Return to Blue, Away from Blue) y algunas siglas del combate, como WT o ATKWT, que explica el manual.",
+  "Los rótulos en inglés que ya tenía el original japonés: el menú del título (Birth of Blue, Return to Blue, Away from Blue).",
 ]
 necesitas = [
   "El juego en su versión inglesa, «Seraphic Blue English.zip» (194 MB). Es gratuito y está en [el archivo de rpgmaker.net](https://archive.org/details/rmn-game-2727-seraphic-blue-english), en la carpeta `2727/downloads`. El parche solo funciona sobre esa versión.",
@@ -78,7 +78,7 @@ pasos = [
 [[versiones]]
 version = "1.1"
 fecha = "2026-12-29"
-cambios = "En castellano las siglas de los atributos (PV, PT, ATQ…), los datos de las habilidades y las palabras inglesas que quedaban en los menús. Corregidas 21 descripciones que se montaban sobre el número de página. Se instala encima de la 1.0."
+cambios = "En castellano las siglas (PV, PT, ATQ…), los datos de las habilidades, las iniciales de los estados y las palabras inglesas que quedaban en los menús. Corregidas 21 descripciones que se montaban sobre el número de página. Se instala encima de la 1.0."
 
 [[versiones]]
 version = "1.0"
