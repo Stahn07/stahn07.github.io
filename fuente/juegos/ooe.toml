@@ -19,8 +19,8 @@ encuadre = "0% 50%"
 encuadre_ficha = "50% 40%"
 encuadre_movil = "50% 40%"
 derechos = "© adelta / dramatic create"
-archivo = "Ooe-castellano-v1.0.zip"
-etiqueta = "ooe-v1.0"
+archivo = "Ooe-castellano-v1.1.zip"
+etiqueta = "ooe-v1.1"
 
 # La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
@@ -81,6 +81,12 @@ pasos = [
   "Copia la carpeta `ooe-es` que se crea en la carpeta de mods del juego.",
   "Arranca el juego y déjalo en inglés.",
 ]
+
+[[versiones]]
+version = "1.1"
+fecha = "2026-12-30"
+hora = "10:58"
+cambios = "Corregidas las letras cortadas: en la portada, los menús, los subtítulos de las canciones y algunas láminas, el texto castellano se cortaba donde acababa el inglés. El texto de la historia no cambia. Para actualizar desde la 1.0, borra la carpeta `ooe-es` y aplica el parche nuevo sobre el RomFS original."
 
 [[versiones]]
 version = "1.0"
