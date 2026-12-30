@@ -106,8 +106,16 @@ def boton(j):
 carteles = "".join(f"""<a class="cartel" href="juegos/{j['id']}.html" style="--c:{j['color']}">
 <img src="{v(j['img'])}" alt="" style="object-position:{j['encuadre']}">
 <span class="cartel-txt"><b>{esc(j['titulo'])}</b><span>{esc(' · '.join(j['plataformas']))}</span><span class="cartel-estado">{esc(j['corto'])}</span></span></a>""" for j in juegos)
-novedades = sorted(((x, j) for j in juegos for x in j["cambios"]), key=lambda n: (n[0]["fecha"], n[0].get("hora", "")), reverse=True)[:6]
-novedades = "".join(f"""<li><a href="juegos/{j['id']}.html"><img src="{v(j['img'])}" alt="" width="72" height="72" loading="lazy"><span><b>{esc(j['titulo'])}</b><span>{rico(x['cambios'])}</span></span><span class="cuando">{esc(nombre_cambio(x)) + ' · ' if '/' not in x['version'] else ''}{fecha(x['fecha'])}</span></a></li>""" for x, j in novedades)
+# Novedades: cada juego sale una sola vez, ordenado por su último cambio. El más reciente va en grande;
+# los demás, en una línea que se abre con todos sus cambios, del más nuevo al más antiguo.
+def cuando(x): return f"""<span class="cuando">{esc(nombre_cambio(x)) + ' · ' if '/' not in x['version'] else ''}{fecha(x['fecha'])}</span>"""
+def lista_cambios(xs): return '<ul>' + "".join(f"<li>{cuando(x)}<p>{rico(x['cambios'])}</p></li>" for x in xs) + '</ul>'
+ultima, *demas = sorted(juegos, key=lambda j: (j["cambios"][0]["fecha"], j["cambios"][0].get("hora", "")), reverse=True)
+x, *previos = ultima["cambios"]
+novedades = f"""<li class="ultima"><a href="juegos/{ultima['id']}.html"><img src="{v(ultima['arte'])}" alt="" style="object-position:{ultima['encuadre_ficha']}" loading="lazy"><span class="ultima-txt"><b>{esc(ultima['titulo'])}</b>{cuando(x)}<span>{rico(x['cambios'])}</span></span></a>"""
+if previos:
+    novedades += f"""<details><summary>{'Ver el cambio anterior' if len(previos) == 1 else f'Ver los {len(previos)} cambios anteriores'}</summary>{lista_cambios(previos)}</details>"""
+novedades += "</li>" + "".join(f"""<li><details><summary><img src="{v(j['img'])}" alt="" width="48" height="48" loading="lazy"><b>{esc(j['titulo'])}</b>{cuando(j['cambios'][0])}</summary>{lista_cambios(j['cambios'])}<a href="juegos/{j['id']}.html">Ver la ficha de {esc(j['titulo'])}</a></details></li>""" for j in demas)
 donde = "".join(f"""<li><a href="juegos/{j['id']}.html#instalar"><b>{esc(j['titulo'])}</b><span>{esc(', '.join(i['donde'] for i in j['instalar']))}</span></a></li>""" for j in juegos)
 preguntas = "".join(f"<details><summary>{esc(q['p'])}</summary><p>{rico(q['r'])}</p></details>" for q in sitio["preguntas"])
 # Totales de la columna de Novedades: suman lo que pone cada ficha, redondeado hacia abajo.
