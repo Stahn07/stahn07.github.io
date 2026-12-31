@@ -5,7 +5,7 @@ nombre = "dexae"
 # Tu usuario de GitHub, tal cual. Mientras esté vacío, los botones de descarga salen como pendientes.
 usuario = "Stahn07"
 
-# Orden en la portada (nombre del fichero en fuente/juegos/, sin .toml)
+# Juegos que salen en la web (nombre del fichero en fuente/juegos/, sin .toml). El orden lo pone solo la fecha de su primera versión.
 juegos = ["fata-morgana", "white-album-2", "jack-jeanne", "theia", "seraphic-blue", "ooe", "deltarune"]
 
 titular = "Juegos para leer con calma, en castellano"

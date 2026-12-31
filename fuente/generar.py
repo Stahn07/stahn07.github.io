@@ -29,6 +29,8 @@ def nombre_cambio(x): return x.get("nombre") or nombre_version(x["version"])
 
 sitio = lee(AQUI / "sitio.toml")
 juegos = [{"id": i, **lee(AQUI / "juegos" / f"{i}.toml")} for i in sitio["juegos"]]
+# Orden en la web: por la fecha de la primera versión publicada, el más nuevo delante. Actualizar un juego no lo mueve.
+juegos.sort(key=lambda j: min((x["fecha"], x.get("hora", "")) for x in j["versiones"]), reverse=True)
 usuario = sitio["usuario"].strip()
 WEB = f"https://{usuario.lower()}.github.io" if usuario else ""
 REPO = f"https://github.com/{usuario}/{usuario.lower()}.github.io" if usuario else ""
