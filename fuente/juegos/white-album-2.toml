@@ -8,17 +8,17 @@ genero = "Novela visual para mayores de 18 años"
 estudio = "Leaf / AQUAPLUS"
 lineas = 71196
 # Para las cifras de la portada: palabras en castellano, imágenes con texto y subtítulos que instala el parche.
-palabras = 861270
+palabras = 868128
 imagenes = 198
-subtitulos = 3559
+subtitulos = 3562
 color = "#1f4487"
 # Imagen oficial en img/juegos/white-album-2.webp. «encuadre» es la parte que se ve en la portada.
 encuadre = "50% 0%"
 # Lo mismo para el artwork de la ficha, img/arte/white-album-2.webp.
 encuadre_ficha = "50% 50%"
 derechos = "© AQUAPLUS / Leaf"
-archivo = "WA2-castellano-v1.0.zip"
-etiqueta = "white-album-2-v1.0"
+archivo = "WA2-castellano-v2.0.zip"
+etiqueta = "white-album-2-v2.0"
 
 # La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea.
 descripcion = [
@@ -35,35 +35,42 @@ traducido = [
   "Las voces de fondo y los vídeos, con subtítulos.",
   "Subtítulos para las once grabaciones de audio que incluye el parche inglés.",
 ]
-pendiente = ["Las dos novelas digitales que acompañan al parche inglés: no van en este parche."]
+pendiente = [
+  "Las dos novelas digitales que acompañan al parche inglés: no van en este parche.",
+  "Los títulos del menú «Repetir escenas», que en el parche inglés también están en japonés.",
+]
 # De qué idioma sale cada parte. Es opcional: sin estas dos listas, el apartado no sale en la ficha.
 del_japones = [
+  "La revisión del guion del juego y de Special Contents: el texto se ha comparado con el japonés, que es el que manda. El inglés de MAO, 2.1 y 3.0, ha servido de segunda opinión.",
+  "La revisión de los subtítulos de vídeos, voces de fondo y grabaciones, con ayuda de una transcripción automática de las voces japonesas.",
   "Los letreros y carteles que el parche inglés dejó en japonés.",
 ]
 del_ingles = [
-  "El guion del juego y de Special Contents. Parte del inglés de MAO 2.1, con el japonés como referencia. Sigue muy de cerca al inglés y puede arrastrar errores suyos.",
-  "Los subtítulos de los vídeos, de las voces de fondo y de las once grabaciones de audio. No se han cotejado con las voces japonesas, así que pueden arrastrar algún error del inglés.",
+  "La primera traducción del guion y de los subtítulos, la de la versión 1.0, partió del inglés de MAO 2.1. Sobre ella se ha hecho la revisión.",
+  "Algunas escenas para adultos y una de las once grabaciones no han entrado en la revisión: siguen como en la 1.0 y pueden arrastrar errores del inglés.",
   "La mayor parte de los menús.",
 ]
 # Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
 apoyo = "White Album 2 es obra de Leaf y AQUAPLUS. Si vas a jugar con esta traducción, hazlo con un juego comprado: es la mejor forma de agradecerles su trabajo y de que sigan apostando por historias como esta. Y si te gusta, recomiéndalo."
 necesitas = [
   "El juego original japonés para PC, White Album 2 Extended Edition, instalado. White Album 2 Visual Enhanced, la edición nueva de Steam, no sirve: el parche no funciona con ella.",
-  "El [parche inglés de MAO, versión 2.1.0](https://github.com/MAO-TLs/white-album-2/releases/tag/v2.1.0), ya instalado. Este parche se aplica encima. La 3.0, que es la que MAO ofrece ahora, no sirve: el instalador se para sin modificar nada.",
+  "El parche inglés de MAO ya instalado, en su versión [3.0.0](https://github.com/MAO-TLs/white-album-2/releases/tag/v3.0.0) o [2.1.0](https://github.com/MAO-TLs/white-album-2/releases/tag/v2.1.0). Este parche se aplica encima y el resultado es el mismo con las dos.",
   "Unos 700 MB libres, y 1,3 GB más si quieres los vídeos.",
   "Para los vídeos, `ffmpeg`. En Windows sirve el que descarga el «Movie Patcher» del parche inglés.",
 ]
 
 quitar = "Ejecuta `Instalar.exe --restaurar` o `./instalar-linux --restaurar` desde una terminal. Vuelve al parche inglés."
 probado = [
-  "El instalador de Linux, sobre los archivos del parche inglés v2.1.0: instala los textos de los dos programas y también vuelve al inglés.",
-  "El instalador de Windows, con Wine.",
+  "El instalador de Linux, sobre el parche inglés 2.1.0, sobre el 3.0.0 y sobre la versión 1.0 de esta traducción: instala los dos programas, crea los vídeos y también vuelve al inglés.",
+  "El instalador de Windows, con Wine y sin los vídeos.",
+  "El juego y Special Contents, en Linux: menús, partidas guardadas, elecciones, historial, subtítulos y una muestra de escenas.",
 ]
-sin_probar = ["El instalador en un Windows real."]
+sin_probar = ["El instalador en un Windows real.", "Una partida completa con los textos de la 2.0."]
 avisos = [
   "No hace falta haber jugado al primer White Album. Special Contents reúne historias y extras: déjalo para cuando termines el juego.",
-  "Las partidas guardadas siguen valiendo.",
-  "Si el instalador dice que un archivo no es el del parche inglés v2.1.0, instala [esa versión](https://github.com/MAO-TLs/white-album-2/releases/tag/v2.1.0) y repite.",
+  "Si ya tienes la 1.0, ejecuta el instalador nuevo sin quitar nada y di que sí a los vídeos, que también cambian.",
+  "Las partidas guardadas siguen valiendo. Si al cargar una el texto salta, sigue desde otra anterior.",
+  "Si el instalador dice que un archivo no es el del parche inglés de MAO, vuelve a instalar ese parche y repite.",
 ]
 creditos = "Parche inglés: MAO (dirección), GPT-6 Astra (traducción) y gambs. Base técnica: Todokanai Translation. Subtítulos de las voces de fondo: Ben (Avuxo) y Todokanai Translation."
 
@@ -81,6 +88,12 @@ pasos = [
   "Abre una terminal en la carpeta extraída y ejecuta `./instalar-linux \"/ruta/a/WHITE ALBUM2\"`.",
   "Comprueba que en la lista salgan el juego y Special Contents. Lo encuentra solo si está en la carpeta de al lado.",
 ]
+
+[[versiones]]
+version = "2.0"
+fecha = "2026-12-31"
+hora = "15:42"
+cambios = "Revisión de la traducción contra el guion japonés, con una lectura final solo en castellano: unas 33.000 líneas cambiadas, desde errores de sentido heredados del inglés hasta frases que sonaban a traducción. Corregidas también más de 500 líneas que mostraban el texto de otra. Los 30 vídeos llevan subtítulos nuevos y hay una veintena de imágenes retocadas. Ahora se instala sobre el parche inglés 2.1.0 o 3.0.0, y encima de la 1.0 sin quitar nada."
 
 [[versiones]]
 version = "1.0"
