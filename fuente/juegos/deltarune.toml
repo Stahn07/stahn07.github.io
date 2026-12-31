@@ -1,0 +1,92 @@
+titulo = "Deltarune"
+subtitulo = "Capítulos 1 a 5"
+resumen = "Los cinco capítulos en castellano: diálogos, combates, menús, dibujos y hasta los puzles de letras. Traducido del inglés. Se instala como mod."
+nota = "El parche no incluye el juego."
+corto = "Capítulos 1 a 5 completos"
+plataformas = ["Nintendo Switch"]
+genero = "Juego de rol"
+estudio = "Toby Fox"
+# Textos distintos de tl/es/cap1..5; los que se repiten, también entre capítulos, cuentan una vez.
+lineas = 31817
+# Para las cifras de la portada: palabras en castellano de esos textos, imágenes distintas que instala el parche y subtítulos de vídeo.
+palabras = 210155
+imagenes = 990
+subtitulos = 0
+color = "#0d47a8"
+# Imagen cuadrada oficial del juego en Switch, en img/juegos/deltarune.webp.
+encuadre = "50% 50%"
+# Ilustración oficial de la biblioteca de Steam, en img/arte/deltarune.webp.
+encuadre_ficha = "50% 100%"
+encuadre_movil = "50% 100%"
+derechos = "© Toby Fox"
+archivo = "Deltarune-castellano-v1.0.zip"
+etiqueta = "deltarune-v1.0"
+
+# La trama y nada más, sin destripar: solo el punto de partida. Un párrafo por línea. Sin marcar el género de Kris, como en el juego.
+descripcion = [
+  "Kris vive en un pueblo pequeño y tranquilo donde todos los vecinos son monstruos. Es la única persona humana, habla poquísimo y en clase casi nadie cuenta con su compañía.",
+  "Un día llega tarde al colegio y, como todos tienen ya pareja para el trabajo de clase, le toca hacerlo con Susie, la alumna a la que todo el mundo teme. Antes de empezar, la profesora les pide que traigan tizas del armario del material. Dentro no se ve la pared del fondo. Tampoco hay suelo.",
+  "Caen a un reino hecho de oscuridad, con castillos, bosques y habitantes de lo más raro. Allí espera un príncipe solitario que conoce una antigua leyenda: el día en que el equilibrio entre la luz y la oscuridad se rompa, aparecerán tres héroes para devolverlo. Está convencido de que ya han llegado.",
+  "Kris no dice nada, Susie no quiere ser heroína de nadie y el príncipe solo sueña con tener amigos. Pero el único camino de vuelta a casa pasa por cumplir la leyenda, y hay quien está dispuesto a impedirlo.",
+]
+
+traducido = [
+  "Los cinco capítulos que han salido y la pantalla para elegir capítulo.",
+  "Los diálogos, los combates, los menús, las tiendas y los objetos.",
+  "990 imágenes con texto, contando los fotogramas de las animaciones, y los rótulos de los dos vídeos.",
+  "Los puzles de letras, rehechos con palabras en castellano, y la letra de las canciones que sale en pantalla.",
+  "El teclado para escribir nombres, que ahora tiene Ñ.",
+  "Todo está traducido del inglés. El japonés solo ha servido para resolver dudas.",
+]
+pendiente = [
+  "Las voces y las canciones, que suenan como en el original.",
+  "Los cargos de los créditos y unos pocos rótulos y nombres comerciales, que siguen en inglés a propósito.",
+  "Los capítulos que aún no han salido.",
+]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "Deltarune es obra de Toby Fox y de un equipo muy pequeño, que sigue trabajando en los próximos capítulos. Si vas a jugar con esta traducción, compra el juego: es la mejor forma de agradecérselo y de ayudar a que la historia llegue a su final. Y si te gusta, recomiéndalo."
+necesitas = [
+  "Tu copia del juego para Nintendo Switch con la actualización 1.10, la que trae el capítulo 5. No sirve para la versión de PC ni para la de Switch 2.",
+  "El RomFS del juego, extraído de tu copia con esa actualización instalada.",
+  "Un emulador o una consola que admita mods, y 1 GB libre.",
+  "En Linux y Mac, `xdelta3`. En Windows ya viene incluido.",
+]
+
+quitar = "Borra la carpeta `deltarune-es` de la carpeta de mods. Los archivos del juego no se tocan y las partidas siguen sirviendo. Si has escrito un nombre con Ñ, esa letra dejará de verse."
+probado = [
+  "Los cinco capítulos arrancan en un emulador de PC, y se han recorrido por partes: salas, tiendas, combates, menús y los dos vídeos.",
+  "Una versión anterior, con el principio del capítulo 1, en un emulador para Android.",
+  "Los dos instaladores, el de Windows con Wine en Linux: el resultado es idéntico al esperado.",
+]
+sin_probar = [
+  "Una partida completa de principio a fin: puede haber erratas o algún texto que no quepa.",
+  "Los cinco capítulos en un emulador para Android.",
+  "El instalador en un Windows de verdad y en Mac.",
+  "Una consola con Atmosphère.",
+]
+avisos = [
+  "Deja el juego en inglés: la traducción sustituye a ese idioma. El japonés no cambia.",
+  "Si el juego se actualiza, por ejemplo con un capítulo nuevo, hará falta un parche nuevo.",
+]
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Extrae el .zip entero.",
+  "Arrastra la carpeta del RomFS, la que contiene `chapter1_switch`, encima de `aplicar.bat`.",
+  "Copia la carpeta `deltarune-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego y déjalo en inglés.",
+]
+[[instalar]]
+donde = "Linux y Mac"
+pasos = [
+  "Extrae el .zip, abre una terminal en la carpeta y ejecuta `./aplicar.sh /ruta/al/romfs`.",
+  "Copia la carpeta `deltarune-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego y déjalo en inglés.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2026-12-31"
+hora = "18:02"
+cambios = "Primera versión pública, con los cinco capítulos."

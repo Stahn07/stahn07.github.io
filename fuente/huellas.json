@@ -58,5 +58,9 @@
  "WA2-castellano-v2.0.zip": {
   "bytes": 107226380,
   "sha256": "bebb8761e0e11355d6771cb8ec21585d408913c83dec00d10ec636ac58843cc8"
+ },
+ "Deltarune-castellano-v1.0.zip": {
+  "bytes": 88980817,
+  "sha256": "fc9fb8d2983d1723af00473542bdf953c01762fe05add9862fa18aeef49e0742"
  }
 }
