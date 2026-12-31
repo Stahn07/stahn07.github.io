@@ -38,11 +38,10 @@ traducido = [
 pendiente = ["Las dos novelas digitales que acompañan al parche inglés: no van en este parche."]
 # De qué idioma sale cada parte. Es opcional: sin estas dos listas, el apartado no sale en la ficha.
 del_japones = [
-  "El guion del juego y de Special Contents, línea a línea, con el inglés de MAO como apoyo. Si no coincidían, mandaba el japonés.",
-  "Los nombres, los términos y la forma de tratarse de los personajes.",
   "Los letreros y carteles que el parche inglés dejó en japonés.",
 ]
 del_ingles = [
+  "El guion del juego y de Special Contents. Parte del inglés de MAO 2.1, con el japonés como referencia. Sigue muy de cerca al inglés y puede arrastrar errores suyos.",
   "Los subtítulos de los vídeos, de las voces de fondo y de las once grabaciones de audio. No se han cotejado con las voces japonesas, así que pueden arrastrar algún error del inglés.",
   "La mayor parte de los menús.",
 ]
@@ -50,7 +49,7 @@ del_ingles = [
 apoyo = "White Album 2 es obra de Leaf y AQUAPLUS. Si vas a jugar con esta traducción, hazlo con un juego comprado: es la mejor forma de agradecerles su trabajo y de que sigan apostando por historias como esta. Y si te gusta, recomiéndalo."
 necesitas = [
   "El juego original japonés para PC, White Album 2 Extended Edition, instalado. White Album 2 Visual Enhanced, la edición nueva de Steam, no sirve: el parche no funciona con ella.",
-  "El [parche inglés de MAO v2.1.0](https://mao-tls.github.io/white-album-2/), ya instalado. Este parche se aplica encima.",
+  "El [parche inglés de MAO, versión 2.1.0](https://github.com/MAO-TLs/white-album-2/releases/tag/v2.1.0), ya instalado. Este parche se aplica encima. La 3.0, que es la que MAO ofrece ahora, no sirve: el instalador se para sin modificar nada.",
   "Unos 700 MB libres, y 1,3 GB más si quieres los vídeos.",
   "Para los vídeos, `ffmpeg`. En Windows sirve el que descarga el «Movie Patcher» del parche inglés.",
 ]
@@ -64,7 +63,7 @@ sin_probar = ["El instalador en un Windows real."]
 avisos = [
   "No hace falta haber jugado al primer White Album. Special Contents reúne historias y extras: déjalo para cuando termines el juego.",
   "Las partidas guardadas siguen valiendo.",
-  "Si el instalador dice que un archivo no es el del parche inglés v2.1.0, reinstala ese parche y repite.",
+  "Si el instalador dice que un archivo no es el del parche inglés v2.1.0, instala [esa versión](https://github.com/MAO-TLs/white-album-2/releases/tag/v2.1.0) y repite.",
 ]
 creditos = "Parche inglés: MAO (dirección), GPT-6 Astra (traducción) y gambs. Base técnica: Todokanai Translation. Subtítulos de las voces de fondo: Ben (Avuxo) y Todokanai Translation."
 
