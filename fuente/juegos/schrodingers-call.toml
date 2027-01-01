@@ -1,0 +1,89 @@
+titulo = "Schrödinger's Call"
+subtitulo = ""
+resumen = "La historia entera en castellano, traducida directamente del japonés: diálogos, respuestas, cuaderno, menús y las frases de los vídeos. Se instala como mod."
+nota = "El parche no incluye el juego."
+corto = "Traducción completa"
+plataformas = ["Nintendo Switch"]
+genero = "Novela visual y aventura"
+estudio = "Acrobatic Chirimenjako"
+# Textos distintos de tl/*.json del proyecto (diálogo, menús, cuaderno, variables y nombres); los repetidos cuentan una vez.
+lineas = 13812
+# Para las cifras de la portada: palabras en castellano de esos textos, imágenes con texto que instala el parche y subtítulos de vídeo.
+palabras = 95869
+imagenes = 1
+subtitulos = 0
+color = "#3b259c"
+# Carátula oficial de Steam, en img/juegos/schrodingers-call.webp.
+encuadre = "50% 100%"
+# Captura oficial sin texto de la tienda, en img/arte/schrodingers-call.webp (distinta de la carátula).
+encuadre_ficha = "30% 30%"
+encuadre_movil = "20% 30%"
+derechos = "© Acrobatic Chirimenjako / SHUEISHA, SHUEISHA GAMES"
+archivo = "Schrodinger-castellano-v1.0.zip"
+etiqueta = "schrodinger-v1.0"
+
+# La trama y nada más, sin destripar: solo el punto de partida, lo que cuentan las tiendas y los primeros minutos. Un párrafo por línea.
+descripcion = [
+  "Mary despierta a oscuras, sin un solo recuerdo. A su lado hay un teléfono antiguo y un gato negro que habla y que parece saber de ella más que ella misma.",
+  "El gato le explica lo que pasa: la luna ha caído y al mundo le quedan 21 nanosegundos. En ese instante detenido nadie está del todo vivo ni del todo muerto, y hay almas que no consiguen marcharse porque se les ha quedado algo por decir.",
+  "Mary va a ser la última confidente del mundo. Cuando suene el teléfono tendrá que descolgar, escuchar a quien llame, apuntar en su cuaderno lo que le cuente y encontrar las palabras que necesita oír.",
+  "Al otro lado de la línea la esperan personas con remordimientos, secretos y despedidas pendientes. Y, entre una llamada y otra, queda la pregunta que nadie le contesta: quién es ella.",
+]
+
+traducido = [
+  "La historia entera: los diálogos, las opciones y las respuestas.",
+  "El cuaderno de Mary, con sus notas manuscritas, y la agenda.",
+  "Los menús, los ajustes y los avisos.",
+  "Las frases escritas en 14 vídeos y la única imagen con texto.",
+  "Todo está traducido del japonés. El inglés solo ha servido de apoyo.",
+]
+pendiente = [
+  "Los créditos y el logotipo, que se han dejado como están a propósito.",
+]
+# Solo en los juegos que se venden: nota para animar a comprarlos, sin enlaces.
+apoyo = "Schrödinger's Call es obra de Acrobatic Chirimenjako y salió en 2026 sin castellano. Si vas a jugar con esta traducción, compra el juego: es la mejor forma de agradecérselo y de que puedan seguir contando historias así. Y si te gusta, recomiéndalo."
+necesitas = [
+  "Tu copia del juego para Nintendo Switch con la actualización 1.0.2. No sirve para la versión de PC ni para la de Switch 2.",
+  "El RomFS del juego, extraído de tu copia con esa actualización instalada.",
+  "Un emulador o una consola que admita mods, y 400 MB libres contando el parche.",
+  "En Linux y Mac, `xdelta3`. En Windows ya viene incluido.",
+]
+
+quitar = "Borra la carpeta `schrodinger-es` de la carpeta de mods. Los archivos del juego no se tocan y las partidas siguen sirviendo."
+probado = [
+  "El juego recorrido por partes, del principio al final, en un emulador de PC: 72 tramos.",
+  "Una versión anterior, con los primeros minutos, en un emulador para Android.",
+  "Los dos instaladores, el de Windows con Wine en Linux: el resultado es idéntico al esperado.",
+]
+sin_probar = [
+  "Una partida completa seguida y todas las ramas de las opciones: puede haber erratas o algún texto que no quepa.",
+  "La versión final en un emulador para Android.",
+  "El instalador en un Windows de verdad y en Mac.",
+  "Una consola con Atmosphère.",
+]
+avisos = [
+  "La traducción sustituye al inglés. Con el sistema en español o en inglés sale directamente; si no, elige «Español» en los ajustes del juego. El japonés no cambia.",
+  "Si el juego se actualiza, hará falta un parche nuevo.",
+]
+
+[[instalar]]
+donde = "Windows"
+pasos = [
+  "Extrae el .zip entero.",
+  "Arrastra la carpeta del RomFS, la que contiene `Data`, encima de `aplicar.bat`.",
+  "Copia la carpeta `schrodinger-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego.",
+]
+[[instalar]]
+donde = "Linux y Mac"
+pasos = [
+  "Extrae el .zip, abre una terminal en la carpeta y ejecuta `./aplicar.sh /ruta/al/romfs`.",
+  "Copia la carpeta `schrodinger-es` que se crea en la carpeta de mods del juego.",
+  "Arranca el juego.",
+]
+
+[[versiones]]
+version = "1.0"
+fecha = "2027-01-01"
+hora = "10:14"
+cambios = "Primera versión pública, con el juego completo."

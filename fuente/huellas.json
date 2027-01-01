@@ -62,5 +62,9 @@
  "Deltarune-castellano-v1.0.zip": {
   "bytes": 88980817,
   "sha256": "fc9fb8d2983d1723af00473542bdf953c01762fe05add9862fa18aeef49e0742"
+ },
+ "Schrodinger-castellano-v1.0.zip": {
+  "bytes": 89391293,
+  "sha256": "594e7115bf2f55e6ecea200aeb9e6d2a36ffb76155cfb6eb51339765266e0bb1"
  }
 }
